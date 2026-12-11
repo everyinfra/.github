@@ -5,11 +5,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="The public web, as JSON, for AI agents. A line spider walks across a Xiaohongshu note, a TikTok video and an Amazon product; each field it lands on is typed out as JSON. 612 data APIs across 106 platforms, 17 search tools, CAPTCHA solving for 52 types and an AI API with one API key." src="assets/hero-light.svg" width="100%">
+    <img alt="The public web, as JSON, for AI agents. A line spider walks across a Xiaohongshu note, a TikTok video and an Amazon product; each field it lands on is typed out as JSON. 816 data APIs across 114 platforms, 17 search tools, CAPTCHA solving for 52 types and an AI API with one API key." src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
-**Data, web search, CAPTCHA solving and an OpenAI-compatible AI API for AI applications and agents. One API key, through REST, MCP or SDK. Pay per call; failed or empty calls are not charged.**
+**Data, web search, CAPTCHA solving and an OpenAI-compatible AI API for AI applications and agents. One API key, through REST, MCP or SDK. Pay per call; failed requests are not charged.**
 
 <a href="https://everyinfra.com/en/docs?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_get_key#quickstart"><img src="https://img.shields.io/badge/Get_API_key-0A7F73?style=for-the-badge" alt="Get API key"></a>
 <a href="https://everyinfra.com/en/docs?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_docs"><img src="https://img.shields.io/badge/Docs-2F363D?style=for-the-badge" alt="Docs"></a>
@@ -26,7 +26,7 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 
 | Product | What you get |
 | --- | --- |
-| [Data](https://everyinfra.com/en/market?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data) | 612 capabilities across 106 platforms, from $0.56 per 1,000 calls |
+| [Data](https://everyinfra.com/en/market?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data) | 816 capabilities across 114 platforms, from $0.56 per 1,000 calls |
 | [Search](https://everyinfra.com/en/products/search?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_search) | 17 web search tools with source links |
 | [CAPTCHA](https://everyinfra.com/en/captcha?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_captcha) | 52 challenge types |
 | [AI](https://everyinfra.com/en/products/ai?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_ai) | OpenAI-compatible chat completions, free after a top-up |

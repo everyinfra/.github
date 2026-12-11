@@ -5,11 +5,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="面向 AI Agent 的公开网页 JSON。一只线条蜘蛛走过小红书笔记、TikTok 视频和亚马逊商品页，脚落到的字段逐字打成 JSON。106 个平台 612 项数据能力、17 个搜索工具、52 种验证码识别和 AI 接口，一个 API Key 全部可用。" src="assets/hero-light.svg" width="100%">
+    <img alt="面向 AI Agent 的公开网页 JSON。一只线条蜘蛛走过小红书笔记、TikTok 视频和亚马逊商品页，脚落到的字段逐字打成 JSON。114 个平台 816 项数据能力、17 个搜索工具、52 种验证码识别和 AI 接口，一个 API Key 全部可用。" src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
-**给 AI 应用和 Agent 的数据、网页搜索、验证码识别和 <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI 兼容 AI 接口。一个 API Key，走 REST、MCP 或 SDK 都行。按次计费，失败和空结果不扣费。**
+**给 AI 应用和 Agent 的数据、网页搜索、验证码识别和 <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI 兼容 AI 接口。一个 API Key，走 REST、MCP 或 SDK 都行。按次计费，失败的请求不扣费。**
 
 <a href="https://everyinfra.com/docs?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_get_key_zh#quickstart"><img src="https://img.shields.io/badge/获取_API_Key-0A7F73?style=for-the-badge" alt="获取 API Key"></a>
 <a href="https://everyinfra.com/docs?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_docs_zh"><img src="https://img.shields.io/badge/文档-2F363D?style=for-the-badge" alt="文档"></a>
@@ -26,7 +26,7 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 
 | 产品 | 能做什么 |
 | --- | --- |
-| [数据](https://everyinfra.com/market?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data_zh) | 106 个平台 612 项能力，每千次 $0.56 起 |
+| [数据](https://everyinfra.com/market?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data_zh) | 114 个平台 816 项能力，每千次 $0.56 起 |
 | [搜索](https://everyinfra.com/products/search?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_search_zh) | 17 个网页搜索工具，结果带来源链接 |
 | [验证码](https://everyinfra.com/captcha?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_captcha_zh) | 52 种验证码类型 |
 | [AI](https://everyinfra.com/products/ai?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_ai_zh) | <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI 兼容的对话接口，充值后免费用 |
