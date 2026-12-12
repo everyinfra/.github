@@ -1,3 +1,6 @@
+<!-- ph-launch-banner -->
+> **We launched on Product Hunt on December 12.** Try it and tell us what to add next: https://www.producthunt.com/posts/everyinfra
+
 <!-- rq223-banner -->
 <p align="center"><img alt="EveryInfra — The public web, as JSON, for AI applications and agents" src="assets/banner-en.jpg" width="100%"></p>
 
