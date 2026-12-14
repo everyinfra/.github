@@ -42,7 +42,7 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 
 ## Cifras en vivo y actividad
 
-<!-- readme-stats: charts are regenerated daily, do not edit by hand -->
+<!-- readme-stats: charts are regenerated weekly, do not edit by hand -->
 
 Los dos gráficos se regeneran cada día: el primero con los catálogos en vivo y el segundo con el historial git de todos los repositorios de EveryInfra, incluido el gateway privado (solo recuentos). Cada uno muestra su hora de actualización.
 

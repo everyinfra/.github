@@ -45,7 +45,7 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 
 ## Live numbers and activity
 
-<!-- readme-stats: charts are regenerated daily, do not edit by hand -->
+<!-- readme-stats: charts are regenerated weekly, do not edit by hand -->
 
 Both charts are regenerated every day: the first from the live catalogs, the second from the git history of all EveryInfra repositories, including the private gateway (counts only). Each chart prints its update time.
 
