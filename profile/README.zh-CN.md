@@ -42,9 +42,9 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 
 ## 实时数字与活跃度
 
-<!-- readme-stats: charts are regenerated daily, do not edit by hand -->
+<!-- readme-stats: charts are regenerated weekly, do not edit by hand -->
 
-两张图每天重新生成：第一张读线上目录，第二张读 EveryInfra 全部仓库（含未公开的网关仓，只统计数量）的 git 记录。图上写着更新时间。
+两张图每周重新生成：第一张读线上目录，第二张读 EveryInfra 全部仓库（含未公开的网关仓，只统计数量）的 git 记录。图上写着更新时间。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme-stats/coverage-zh-dark.svg">
