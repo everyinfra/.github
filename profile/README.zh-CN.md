@@ -9,7 +9,7 @@
   </picture>
 </p>
 
-**给 AI 应用和 Agent 的数据、网页搜索、验证码识别和 <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI 兼容 AI 接口。一个 API Key，走 REST、MCP 或 SDK 都行。按次计费，失败的请求不扣费。**
+**给 AI 应用和 Agent 的数据、网页搜索、验证码识别和 <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI 兼容 AI 接口。一个 API Key，走 REST、MCP 或 SDK 都行。按次计费。**
 
 <a href="https://everyinfra.com/docs?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_get_key_zh#quickstart"><img src="https://img.shields.io/badge/获取_API_Key-0A7F73?style=for-the-badge" alt="获取 API Key"></a>
 <a href="https://everyinfra.com/docs?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_docs_zh"><img src="https://img.shields.io/badge/文档-2F363D?style=for-the-badge" alt="文档"></a>

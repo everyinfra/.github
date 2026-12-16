@@ -12,7 +12,7 @@
   </picture>
 </p>
 
-**Data, web search, CAPTCHA solving and an OpenAI-compatible AI API for AI applications and agents. One API key, through REST, MCP or SDK. Pay per call; failed requests are not charged.**
+**Data, web search, CAPTCHA solving and an OpenAI-compatible AI API for AI applications and agents. One API key, through REST, MCP or SDK. Pay per call.**
 
 <a href="https://everyinfra.com/en/docs?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_get_key#quickstart"><img src="https://img.shields.io/badge/Get_API_key-0A7F73?style=for-the-badge" alt="Get API key"></a>
 <a href="https://everyinfra.com/en/docs?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_docs"><img src="https://img.shields.io/badge/Docs-2F363D?style=for-the-badge" alt="Docs"></a>
