@@ -9,7 +9,7 @@
   </picture>
 </p>
 
-**Datos, búsqueda web, resolución de CAPTCHA y una API de IA compatible con <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI para aplicaciones y agentes de IA. Una sola clave API, por REST, MCP o SDK. Pagas por llamada; las solicitudes fallidas no se cobran.**
+**Datos, búsqueda web, resolución de CAPTCHA y una API de IA compatible con <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI para aplicaciones y agentes de IA. Una sola clave API, por REST, MCP o SDK. Pagas por llamada.**
 
 <a href="https://everyinfra.com/es/docs?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_get_key_es#quickstart"><img src="https://img.shields.io/badge/Obtener_clave_API-0A7F73?style=for-the-badge" alt="Obtener clave API"></a>
 <a href="https://everyinfra.com/es/docs?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_docs_es"><img src="https://img.shields.io/badge/Documentación-2F363D?style=for-the-badge" alt="Documentación"></a>
