@@ -5,15 +5,16 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="面向 AI Agent 的公开网页 JSON。一只线条蜘蛛走过小红书笔记、TikTok 视频和亚马逊商品页，脚落到的字段逐字打成 JSON。114 个平台 816 项数据能力、17 个搜索工具、52 种验证码识别和 AI 接口，一个 API Key 全部可用。" src="assets/hero-light.svg" width="100%">
+    <img alt="面向 AI Agent 的公开网页 JSON。一只线条蜘蛛走过小红书笔记、TikTok 视频和亚马逊商品页，脚落到的字段逐字打成 JSON。121 个平台 873 项数据能力、9 平台垂直视频转写、17 个搜索工具和 AI 接口，一个 API Key 全部可用。" src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
-**给 AI 应用和 Agent 的数据、网页搜索、验证码识别和 <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI 兼容 AI 接口。一个 API Key，走 REST、MCP 或 SDK 都行。按次计费。**
+**给 AI 应用和 Agent 的结构化网页数据、按平台垂直视频转写、网页搜索和 <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI 兼容 AI 接口。一个 API Key，走 REST、MCP、n8n 或 SDK 都行。按次计费。**
 
-<a href="https://everyinfra.com/docs?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_get_key_zh#quickstart"><img src="https://img.shields.io/badge/获取_API_Key-0A7F73?style=for-the-badge" alt="获取 API Key"></a>
-<a href="https://everyinfra.com/docs?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_docs_zh"><img src="https://img.shields.io/badge/文档-2F363D?style=for-the-badge" alt="文档"></a>
+<a href="https://everyinfra.com/docs?ref=d1-org-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_get_key_zh#quickstart"><img src="https://img.shields.io/badge/获取_API_Key-0A7F73?style=for-the-badge" alt="获取 API Key"></a>
+<a href="https://everyinfra.com/docs?ref=d1-org-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_docs_zh"><img src="https://img.shields.io/badge/文档-2F363D?style=for-the-badge" alt="文档"></a>
 <a href="https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/i18n/README.zh-CN.md"><img src="https://img.shields.io/badge/Agent_插件-2F363D?style=for-the-badge&logo=github&logoColor=white" alt="Agent 插件"></a>
+<a href="https://www.npmjs.com/package/n8n-nodes-everyinfra"><img src="https://img.shields.io/badge/n8n_节点_0.2.0-EA4B71?style=for-the-badge" alt="n8n 节点"></a>
 
 ```bash
 claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
@@ -26,10 +27,11 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 
 | 产品 | 能做什么 |
 | --- | --- |
-| [数据](https://everyinfra.com/market?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data_zh) | 114 个平台 816 项能力，每千次 $0.56 起 |
-| [搜索](https://everyinfra.com/products/search?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_search_zh) | 17 个网页搜索工具，结果带来源链接 |
-| [验证码](https://everyinfra.com/captcha?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_captcha_zh) | 52 种验证码类型 |
-| [AI](https://everyinfra.com/products/ai?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_ai_zh) | <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI 兼容的对话接口，充值后免费用 |
+| [数据](https://everyinfra.com/market?ref=d1-org-data-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data_zh) | 121 个平台 873 项能力，每千次 $0.56 起（失败不计费） |
+| [视频转写](https://everyinfra.com/en/youtube-api?ref=d1-org-video-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_video_zh) | 9 大视频平台按平台垂直字幕/转写（YouTube / TikTok / 抖音 / B 站 / X / Reddit / Facebook / LinkedIn / 优酷）：原生字幕 $0.56/千次，长视频 ASR $2.50/千分钟 |
+| [搜索](https://everyinfra.com/en/market/search-seo?ref=d1-org-search-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_search_zh) | 17 个网页搜索工具，结果带来源链接 |
+| [AI](https://everyinfra.com/en/market/ai?ref=d1-org-ai-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_ai_zh) | <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI 兼容的对话接口，充值后免费用 |
+| [n8n 节点](https://github.com/everyinfra/n8n-nodes-everyinfra) | 官方 `n8n-nodes-everyinfra@0.2.0` 社区节点与 AI Agent 工具（Top 15 零 JSON 预设 + 异步轮询） |
 
 <!-- rq223-listed -->
 <picture>
@@ -85,9 +87,10 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 <details>
 <summary><b>SDK 发布与开源工具</b></summary>
 
-- [EveryInfra SDK v0.2.1](https://github.com/everyinfra/everyinfra-agent-plugins/releases/tag/v0.2.1)：Python wheel 和 Node 包，附 SHA-256 校验值，直接从 GitHub Release 安装。
-- 独立 Skill：[Router](https://github.com/everyinfra/everyinfra-router-plugin) · [EveryData](https://github.com/everyinfra/everydata-plugin) · [EverySearch](https://github.com/everyinfra/everysearch-plugin) · [EveryAI](https://github.com/everyinfra/everyai-plugin) · [EverySolve](https://github.com/everyinfra/everysolve-plugin) · [EveryMail](https://github.com/everyinfra/everymail-plugin) · [EveryNumber](https://github.com/everyinfra/everynumber-plugin) · [EveryProxy](https://github.com/everyinfra/everyproxy-plugin) · [Research](https://github.com/everyinfra/everyinfra-research-plugin) · [Data Export](https://github.com/everyinfra/everyinfra-data-export-plugin)
+- [n8n 官方社区节点（`n8n-nodes-everyinfra@0.2.0`）](https://github.com/everyinfra/n8n-nodes-everyinfra)：带 SLSA v1 provenance 认证，支持 AI Agent Tool 与异步自动轮询。
+- [EveryInfra SDK](https://everyinfra.com/docs?ref=d1-org-sdk-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=sdk_docs_zh)：Python（`pip install everyinfra`）和 Node（`npm install everyinfra`）客户端。
+- 独立 Skill：[Router](https://github.com/everyinfra/everyinfra-router-plugin) · [EveryData](https://github.com/everyinfra/everydata-plugin) · [EverySearch](https://github.com/everyinfra/everysearch-plugin) · [EveryAI](https://github.com/everyinfra/everyai-plugin) · [EveryMail](https://github.com/everyinfra/everymail-plugin) · [EveryProxy](https://github.com/everyinfra/everyproxy-plugin) · [Research](https://github.com/everyinfra/everyinfra-research-plugin) · [Data Export](https://github.com/everyinfra/everyinfra-data-export-plugin)
 
 </details>
 
-[官网](https://everyinfra.com/?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=footer_site_zh) · [<img src="assets/icons/discord.svg" width="16" height="16" alt=""> Discord](https://discord.gg/9f6KmfekZC) · [<img src="assets/icons/telegram.svg" width="16" height="16" alt=""> Telegram：Everyinfra bot](https://t.me/everyinfra_bot) · [条款](https://everyinfra.com/terms) · [隐私](https://everyinfra.com/privacy)
+[文档](https://everyinfra.com/docs?ref=d1-org-footer-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=footer_site_zh) · [MCP 服务](https://everyinfra.com/en/mcp-server?ref=d1-org-mcp-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=footer_mcp_zh) · [定价](https://everyinfra.com/pricing?ref=d1-org-price-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=footer_pricing_zh) · [<img src="assets/icons/discord.svg" width="16" height="16" alt=""> Discord](https://discord.gg/9f6KmfekZC) · [<img src="assets/icons/telegram.svg" width="16" height="16" alt=""> Telegram：Everyinfra bot](https://t.me/everyinfra_bot) · [条款](https://everyinfra.com/terms) · [隐私](https://everyinfra.com/privacy)

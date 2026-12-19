@@ -8,15 +8,16 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="The public web, as JSON, for AI agents. A line spider walks across a Xiaohongshu note, a TikTok video and an Amazon product; each field it lands on is typed out as JSON. 816 data APIs across 114 platforms, 17 search tools, CAPTCHA solving for 52 types and an AI API with one API key." src="assets/hero-light.svg" width="100%">
+    <img alt="The public web, as JSON, for AI agents. A line spider walks across a Xiaohongshu note, a TikTok video and an Amazon product; each field it lands on is typed out as JSON. 873 data APIs across 121 platforms, platform-native video transcripts, 17 search tools and an AI API with one API key." src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
-**Data, web search, CAPTCHA solving and an OpenAI-compatible AI API for AI applications and agents. One API key, through REST, MCP or SDK. Pay per call.**
+**Structured public web data, platform-native video transcripts, web search and an OpenAI-compatible AI API for AI applications and agents. One API key, through REST, MCP, n8n or SDK. Pay per call.**
 
-<a href="https://everyinfra.com/en/docs?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_get_key#quickstart"><img src="https://img.shields.io/badge/Get_API_key-0A7F73?style=for-the-badge" alt="Get API key"></a>
-<a href="https://everyinfra.com/en/docs?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_docs"><img src="https://img.shields.io/badge/Docs-2F363D?style=for-the-badge" alt="Docs"></a>
+<a href="https://everyinfra.com/en/docs?ref=d1-org-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_get_key#quickstart"><img src="https://img.shields.io/badge/Get_API_key-0A7F73?style=for-the-badge" alt="Get API key"></a>
+<a href="https://everyinfra.com/en/docs?ref=d1-org-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_docs"><img src="https://img.shields.io/badge/Docs-2F363D?style=for-the-badge" alt="Docs"></a>
 <a href="https://github.com/everyinfra/everyinfra-agent-plugins"><img src="https://img.shields.io/badge/Agent_plugin-2F363D?style=for-the-badge&logo=github&logoColor=white" alt="Agent plugin"></a>
+<a href="https://www.npmjs.com/package/n8n-nodes-everyinfra"><img src="https://img.shields.io/badge/n8n_Node_0.2.0-EA4B71?style=for-the-badge" alt="n8n Node"></a>
 
 ```bash
 claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
@@ -29,10 +30,11 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 
 | Product | What you get |
 | --- | --- |
-| [Data](https://everyinfra.com/en/market?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data) | 816 capabilities across 114 platforms, from $0.56 per 1,000 calls |
-| [Search](https://everyinfra.com/en/products/search?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_search) | 17 web search tools with source links |
-| [CAPTCHA](https://everyinfra.com/en/captcha?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_captcha) | 52 challenge types |
-| [AI](https://everyinfra.com/en/products/ai?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_ai) | OpenAI-compatible chat completions, free after a top-up |
+| [Data](https://everyinfra.com/en/market?ref=d1-org-data-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data) | 873 capabilities across 121 platforms, from $0.56 per 1,000 calls (failed runs $0) |
+| [Video Transcripts](https://everyinfra.com/en/youtube-api?ref=d1-org-video-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_video) | Platform-native transcripts across 9 video platforms (YouTube, TikTok, Douyin, Bilibili, X, Reddit, Facebook, LinkedIn, Youku): $0.56/1K native captions; $2.50/1K min long-video ASR |
+| [Search](https://everyinfra.com/en/market/search-seo?ref=d1-org-search-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_search) | 17 web search tools with source links |
+| [AI](https://everyinfra.com/en/market/ai?ref=d1-org-ai-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_ai) | OpenAI-compatible chat completions, free after a top-up |
+| [n8n Node](https://github.com/everyinfra/n8n-nodes-everyinfra) | Official `n8n-nodes-everyinfra@0.2.0` community node & AI Agent tool with Top 15 presets and async job polling |
 
 <!-- rq223-listed -->
 <picture>
@@ -88,15 +90,16 @@ Full bios: education, previous roles and what each person owns at EveryInfra →
 <details>
 <summary><b>SDK releases and open-source tools</b></summary>
 
-- [EveryInfra SDK v0.2.1](https://github.com/everyinfra/everyinfra-agent-plugins/releases/tag/v0.2.1): Python wheel and Node package with SHA-256 checksums, installable from the GitHub release.
-- Standalone skills: [Router](https://github.com/everyinfra/everyinfra-router-plugin) · [EveryData](https://github.com/everyinfra/everydata-plugin) · [EverySearch](https://github.com/everyinfra/everysearch-plugin) · [EveryAI](https://github.com/everyinfra/everyai-plugin) · [EverySolve](https://github.com/everyinfra/everysolve-plugin) · [EveryMail](https://github.com/everyinfra/everymail-plugin) · [EveryNumber](https://github.com/everyinfra/everynumber-plugin) · [EveryProxy](https://github.com/everyinfra/everyproxy-plugin) · [Research](https://github.com/everyinfra/everyinfra-research-plugin) · [Data Export](https://github.com/everyinfra/everyinfra-data-export-plugin)
+- [n8n Community Node (`n8n-nodes-everyinfra@0.2.0`)](https://github.com/everyinfra/n8n-nodes-everyinfra): Official n8n node & AI Agent tool with SLSA v1 provenance.
+- [EveryInfra SDK](https://everyinfra.com/en/docs?ref=d1-org-sdk-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=sdk_docs): Python (`pip install everyinfra`) and Node (`npm install everyinfra`) clients.
+- Standalone skills: [Router](https://github.com/everyinfra/everyinfra-router-plugin) · [EveryData](https://github.com/everyinfra/everydata-plugin) · [EverySearch](https://github.com/everyinfra/everysearch-plugin) · [EveryAI](https://github.com/everyinfra/everyai-plugin) · [EveryMail](https://github.com/everyinfra/everymail-plugin) · [EveryProxy](https://github.com/everyinfra/everyproxy-plugin) · [Research](https://github.com/everyinfra/everyinfra-research-plugin) · [Data Export](https://github.com/everyinfra/everyinfra-data-export-plugin)
 
 </details>
 
 <!-- company-info -->
 ## Company
 
-EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com](https://everyinfra.com)
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com/en/docs](https://everyinfra.com/en/docs?ref=d1-org-co-b1)
 <!-- /company-info -->
 
-[Website](https://everyinfra.com/en?utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=footer_site) · [<img src="assets/icons/discord.svg" width="16" height="16" alt=""> Discord](https://discord.gg/9f6KmfekZC) · [<img src="assets/icons/telegram.svg" width="16" height="16" alt=""> Telegram: Everyinfra bot](https://t.me/everyinfra_bot) · [Terms](https://everyinfra.com/terms) · [Privacy](https://everyinfra.com/privacy)
+[Docs](https://everyinfra.com/en/docs?ref=d1-org-footer-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=footer_site) · [MCP Server](https://everyinfra.com/en/mcp-server?ref=d1-org-mcp-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=footer_mcp) · [Pricing](https://everyinfra.com/en/pricing?ref=d1-org-price-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=footer_pricing) · [<img src="assets/icons/discord.svg" width="16" height="16" alt=""> Discord](https://discord.gg/9f6KmfekZC) · [<img src="assets/icons/telegram.svg" width="16" height="16" alt=""> Telegram: Everyinfra bot](https://t.me/everyinfra_bot) · [Terms](https://everyinfra.com/terms) · [Privacy](https://everyinfra.com/privacy)
