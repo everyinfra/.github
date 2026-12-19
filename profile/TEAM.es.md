@@ -171,7 +171,7 @@ EveryInfra se fundó en Santa Clara, California, en 2024. Somos 26 personas en S
   - EPFL, máster en Informática, seguridad (2014–2016)
 - **Antes:**
   - DataDome (París) — Ingeniera de ML → Líder del equipo de huellas digitales (2016–2024)
-- **En EveryInfra:** Diseña los tipos de desafío de la línea CAPTCHA y el comportamiento humano en la recolección.
+- **En EveryInfra:** Diseña el comportamiento humano en la recolección.
 
 ### Grace Liu (刘佳宁) · Responsable de Frontend, consola para desarrolladores
 
