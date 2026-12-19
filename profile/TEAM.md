@@ -171,7 +171,7 @@ EveryInfra was founded in Santa Clara, California in 2024. We are 26 people in S
   - EPFL, M.S. Computer Science, security (2014–2016)
 - **Previously:**
   - DataDome (Paris) — ML Engineer → Fingerprinting team lead (2016–2024)
-- **At EveryInfra:** Designs the challenge types for the CAPTCHA product line and the human-like behavior on the collection side.
+- **At EveryInfra:** Designs the human-like behavior on the collection side.
 
 ### Grace Liu (刘佳宁) · Head of Frontend, developer console
 
