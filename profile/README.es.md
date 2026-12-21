@@ -16,6 +16,7 @@
 <a href="https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/i18n/README.es.md"><img src="https://img.shields.io/badge/Plugin_para_agentes-2F363D?style=for-the-badge&logo=github&logoColor=white" alt="Plugin para agentes"></a>
 <a href="https://www.npmjs.com/package/n8n-nodes-everyinfra"><img src="https://img.shields.io/badge/n8n_Node_0.2.3-EA4B71?style=for-the-badge" alt="n8n Node"></a>
 <a href="https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk"><img src="https://img.shields.io/badge/Chrome_Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Extensión oficial de Chrome"></a>
+<a href="https://marketplace.dify.ai/plugins/everyinfra/everyinfra"><img src="https://img.shields.io/badge/Dify_Marketplace-155EEF?style=for-the-badge" alt="Plugin oficial de Dify"></a>
 
 ```bash
 claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
