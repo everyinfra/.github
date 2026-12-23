@@ -14,7 +14,10 @@
 
 **Structured public web data, platform-native video transcripts, web search and an OpenAI-compatible AI API for AI applications and agents. One API key, through REST, MCP, n8n or SDK. Pay per call.**
 
-<a href="https://everyinfra.com/en/docs?ref=d1-org-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_get_key#quickstart"><img src="https://img.shields.io/badge/Get_API_key-0A7F73?style=for-the-badge" alt="Get API key"></a>
+> **No-signup Bearer API key from `$10 USD` in seconds**: [everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=d1-payfirst-org-b1) · Autonomous agents: [everyinfra.com/auth.md](https://everyinfra.com/auth.md) (`POST /api/v1/prepaid-keys`).
+
+<a href="https://everyinfra.com/en/prepaid?ref=d1-payfirst-org-b1"><img src="https://img.shields.io/badge/Instant_Key_($10_No_Signup)-0A7F73?style=for-the-badge" alt="Instant API key from $10 USD, no signup"></a>
+<a href="https://everyinfra.com/en/docs?ref=d1-org-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_get_key#quickstart"><img src="https://img.shields.io/badge/Get_API_key-0F766E?style=for-the-badge" alt="Get API key"></a>
 <a href="https://everyinfra.com/en/docs?ref=d1-org-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_docs"><img src="https://img.shields.io/badge/Docs-2F363D?style=for-the-badge" alt="Docs"></a>
 <a href="https://github.com/everyinfra/everyinfra-agent-plugins"><img src="https://img.shields.io/badge/Agent_plugin-2F363D?style=for-the-badge&logo=github&logoColor=white" alt="Agent plugin"></a>
 <a href="https://www.npmjs.com/package/n8n-nodes-everyinfra"><img src="https://img.shields.io/badge/n8n_Node_0.2.3-EA4B71?style=for-the-badge" alt="n8n Node"></a>
