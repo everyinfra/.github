@@ -11,9 +11,9 @@
 
 **Datos públicos estructurados, transcripciones de vídeo por plataforma, búsqueda web y una API de IA compatible con <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI para aplicaciones y agentes de IA. Una sola clave API, por REST, MCP, n8n o SDK. Pagas por llamada.**
 
-> **Clave API Bearer sin registro desde `$10 USD`**: [everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=d1-payfirst-org-b1) · Agentes autónomos: [everyinfra.com/auth.md](https://everyinfra.com/auth.md) (`POST /api/v1/prepaid-keys`).
+> **Clave API Bearer sin registro desde `$10 USD`**: [everyinfra.com/es/prepaid](https://everyinfra.com/es/prepaid?ref=d1-payfirst-org-b1) · Agentes autónomos: [everyinfra.com/auth.md](https://everyinfra.com/auth.md) (`POST /api/v1/prepaid-keys`).
 
-<a href="https://everyinfra.com/en/prepaid?ref=d1-payfirst-org-b1"><img src="https://img.shields.io/badge/Clave_Instantánea_($10_Sin_Registro)-0A7F73?style=for-the-badge" alt="Clave API sin registro desde $10 USD"></a>
+<a href="https://everyinfra.com/es/prepaid?ref=d1-payfirst-org-b1"><img src="https://img.shields.io/badge/Clave_Instantánea_($10_Sin_Registro)-0A7F73?style=for-the-badge" alt="Clave API sin registro desde $10 USD"></a>
 <a href="https://everyinfra.com/es/docs?ref=d1-org-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_get_key_es#quickstart"><img src="https://img.shields.io/badge/Obtener_clave_API-0F766E?style=for-the-badge" alt="Obtener clave API"></a>
 <a href="https://everyinfra.com/es/docs?ref=d1-org-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_docs_es"><img src="https://img.shields.io/badge/Documentación-2F363D?style=for-the-badge" alt="Documentación"></a>
 <a href="https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/i18n/README.es.md"><img src="https://img.shields.io/badge/Plugin_para_agentes-2F363D?style=for-the-badge&logo=github&logoColor=white" alt="Plugin para agentes"></a>

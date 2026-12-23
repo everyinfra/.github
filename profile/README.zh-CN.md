@@ -11,9 +11,9 @@
 
 **给 AI 应用和 Agent 的结构化网页数据、按平台垂直视频转写、网页搜索和 <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI 兼容 AI 接口。一个 API Key，走 REST、MCP、n8n 或 SDK 都行。按次计费。**
 
-> **免注册 `$10` 美元秒拿 Bearer API Key**：[everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=d1-payfirst-org-b1) · AI Agent 自主购 Key：[everyinfra.com/auth.md](https://everyinfra.com/auth.md)（`POST /api/v1/prepaid-keys`）。
+> **免注册 `$10` 美元秒拿 Bearer API Key**：[everyinfra.com/prepaid](https://everyinfra.com/prepaid?ref=d1-payfirst-org-b1) · AI Agent 自主购 Key：[everyinfra.com/auth.md](https://everyinfra.com/auth.md)（`POST /api/v1/prepaid-keys`）。
 
-<a href="https://everyinfra.com/en/prepaid?ref=d1-payfirst-org-b1"><img src="https://img.shields.io/badge/免注册秒拿_Key_($10)-0A7F73?style=for-the-badge" alt="免注册先付 $10 秒拿 API Key"></a>
+<a href="https://everyinfra.com/prepaid?ref=d1-payfirst-org-b1"><img src="https://img.shields.io/badge/免注册秒拿_Key_($10)-0A7F73?style=for-the-badge" alt="免注册先付 $10 秒拿 API Key"></a>
 <a href="https://everyinfra.com/docs?ref=d1-org-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_get_key_zh#quickstart"><img src="https://img.shields.io/badge/获取_API_Key-0F766E?style=for-the-badge" alt="获取 API Key"></a>
 <a href="https://everyinfra.com/docs?ref=d1-org-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_docs_zh"><img src="https://img.shields.io/badge/文档-2F363D?style=for-the-badge" alt="文档"></a>
 <a href="https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/i18n/README.zh-CN.md"><img src="https://img.shields.io/badge/Agent_插件-2F363D?style=for-the-badge&logo=github&logoColor=white" alt="Agent 插件"></a>
