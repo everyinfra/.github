@@ -8,7 +8,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="The public web, as JSON, for AI agents. A line spider walks across a Xiaohongshu note, a TikTok video and an Amazon product; each field it lands on is typed out as JSON. 1,142 data APIs across 138 platforms, platform-native video transcripts, 17 search tools and an AI API with one API key." src="assets/hero-light.svg" width="100%">
+    <img alt="The public web, as JSON, for AI agents. A line spider walks across a Xiaohongshu note, a TikTok video and an Amazon product; each field it lands on is typed out as JSON. 1,595 data APIs across 156 platforms, platform-native video transcripts, 17 search tools and an AI API with one API key." src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
@@ -32,7 +32,7 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 
 | Product | What you get |
 | --- | --- |
-| [Data](https://everyinfra.com/en/market?ref=d1-org-data-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data) | 1,142 capabilities across 138 platforms, pay-as-you-go USD from $0.56 per 1,000 calls (per-key spend caps & RPM limits) |
+| [Data](https://everyinfra.com/en/market?ref=d1-org-data-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data) | 1,595 capabilities across 156 platforms, pay-as-you-go USD from $0.56 per 1,000 calls (per-key spend caps & RPM limits) |
 | [Video Transcripts](https://everyinfra.com/en/youtube-api?ref=d1-org-video-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_video) | Platform-native transcripts across 9 video platforms (YouTube, TikTok, Douyin, Bilibili, X, Reddit, Facebook, LinkedIn, Youku): $0.56/1K native captions; $2.50/1K min long-video ASR |
 | [Search](https://everyinfra.com/en/market/search-seo?ref=d1-org-search-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_search) | 17 web search, read, map & crawl tools with source links |
 | [AI](https://everyinfra.com/en/market/ai?ref=d1-org-ai-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_ai) | OpenAI-compatible chat completions, free after a top-up |
