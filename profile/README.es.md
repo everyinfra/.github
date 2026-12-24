@@ -5,7 +5,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="La web pública en JSON para agentes de IA. Una araña de líneas recorre una nota de Xiaohongshu, un vídeo de TikTok y un producto de Amazon; cada campo que pisa se escribe como JSON. 1.713 APIs de datos en 160 plataformas, transcripciones nativas de vídeo, 17 herramientas de búsqueda y una API de IA con una sola API key." src="assets/hero-light.svg" width="100%">
+    <img alt="La web pública en JSON para agentes de IA. Una araña de líneas recorre una nota de Xiaohongshu, un vídeo de TikTok y un producto de Amazon; cada campo que pisa se escribe como JSON. 1.713 APIs de datos en 171 plataformas, transcripciones nativas de vídeo, 17 herramientas de búsqueda y una API de IA con una sola API key." src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
@@ -33,7 +33,7 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 
 | Producto | Qué obtienes |
 | --- | --- |
-| [Datos](https://everyinfra.com/es/market?ref=d1-org-data-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data_es) | 1.713 capacidades en 160 plataformas, pago por uso en USD desde $0.56 por cada 1.000 llamadas (límites de gasto y RPM por clave) |
+| [Datos](https://everyinfra.com/es/market?ref=d1-org-data-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data_es) | 1.713 capacidades en 171 plataformas, pago por uso en USD desde $0.56 por cada 1.000 llamadas (límites de gasto y RPM por clave) |
 | [Transcripciones](https://everyinfra.com/en/youtube-api?ref=d1-org-video-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_video_es) | Transcripciones nativas en 9 plataformas (YouTube, TikTok, Douyin, Bilibili, X, Reddit, Facebook, LinkedIn, Youku): $0.56/1K subtítulos nativos; $2.50/1K min ASR |
 | [Búsqueda](https://everyinfra.com/en/market/search-seo?ref=d1-org-search-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_search_es) | 17 herramientas de búsqueda web, lectura Markdown y rastreo con enlaces a la fuente |
 | [IA](https://everyinfra.com/en/market/ai?ref=d1-org-ai-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_ai_es) | Chat compatible con <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI, gratis después de una recarga |
