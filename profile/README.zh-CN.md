@@ -19,6 +19,7 @@
 <a href="https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/i18n/README.zh-CN.md"><img src="https://img.shields.io/badge/Agent_插件-2F363D?style=for-the-badge&logo=github&logoColor=white" alt="Agent 插件"></a>
 <a href="https://www.npmjs.com/package/n8n-nodes-everyinfra"><img src="https://img.shields.io/badge/n8n_节点_0.2.4-EA4B71?style=for-the-badge" alt="n8n 节点"></a>
 <a href="https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk"><img src="https://img.shields.io/badge/官方_Chrome_扩展-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="官方 Chrome 扩展"></a>
+<a href="https://addons.mozilla.org/addon/everyinfra-json-mcp/"><img src="https://img.shields.io/badge/官方_Firefox_扩展-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="官方 Firefox 扩展"></a>
 <a href="https://marketplace.dify.ai/plugins/everyinfra/everyinfra"><img src="https://img.shields.io/badge/Dify_官方插件商店-155EEF?style=for-the-badge" alt="Dify 官方插件"></a>
 
 ```bash
@@ -37,7 +38,7 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 | [搜索](https://everyinfra.com/en/market/search-seo?ref=d1-org-search-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_search_zh) | 17 个网页搜索与 Markdown 抓取工具，结果带来源链接 |
 | [AI](https://everyinfra.com/en/market/ai?ref=d1-org-ai-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_ai_zh) | <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI 兼容的对话接口，充值后免费用 |
 | [云端 CLI](https://github.com/everyinfra/everyinfra-cli/blob/main/README.zh-CN.md) | 官方 `@everyinfra/cli`（Node & PyPI `uvx`）+ 8 项 Agent Skills 与 10 宿主一键 `setup --agent`，零本地 Chrome 与个人 Cookie |
-| [Chrome 扩展](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk) | 官方 **EveryInfra: Page Data to JSON & MCP** 浏览器扩展，一键把当前网页转结构化 JSON 与 MCP 配置 |
+| [Chrome / Firefox 扩展](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk)（[Firefox](https://addons.mozilla.org/addon/everyinfra-json-mcp/)） | 官方 **EveryInfra: Page Data to JSON & MCP** 浏览器扩展，一键把当前网页转结构化 JSON 与 MCP 配置 |
 | [n8n 节点](https://github.com/everyinfra/n8n-nodes-everyinfra) | 官方 `n8n-nodes-everyinfra@0.2.4` 社区节点与 AI Agent 工具（扁平零 JSON 表单 + 异步轮询） |
 
 <!-- rq223-listed -->
@@ -94,7 +95,7 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 <details>
 <summary><b>SDK 发布与开源工具</b></summary>
 
-- [官方 Chrome 扩展（`EveryInfra: Page Data to JSON & MCP`）](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk)：浏览器内一键提取页面结构化 JSON 并导出 MCP 配置。
+- [官方浏览器扩展（`EveryInfra: Page Data to JSON & MCP`）](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk)（[Firefox 扩展](https://addons.mozilla.org/addon/everyinfra-json-mcp/)）：浏览器内一键提取页面结构化 JSON 并导出 MCP 配置。
 - [官方云端 CLI（`@everyinfra/cli`）](https://github.com/everyinfra/everyinfra-cli/blob/main/README.zh-CN.md)：支持 `npx @everyinfra/cli` 与 `uvx everyinfra-cli`，内置 8 项垂直 Agent Skills 与 10 宿主一键 `everyinfra setup --agent`。
 - [n8n 官方社区节点（`n8n-nodes-everyinfra@0.2.4`）](https://github.com/everyinfra/n8n-nodes-everyinfra)：带 SLSA v1 provenance 认证，支持 AI Agent Tool 与异步自动轮询。
 - [AI 框架与核心 SDK](https://everyinfra.com/docs?ref=d1-org-sdk-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=sdk_docs_zh)：**15 个 PyPI 官方包全满编** — `langchain-everyinfra`、`crewai-everyinfra`、`llama-index-tools-everyinfra`、`everyinfra-haystack`、`openai-agents-everyinfra`、`pydantic-ai-everyinfra`、`autogen-everyinfra`、`semantic-kernel-everyinfra`、`google-adk-everyinfra`、`smolagents-everyinfra`、`dspy-everyinfra`、`strands-everyinfra`、`agno-everyinfra`、`everyinfra-cli` 与核心 `everyinfra`（另含 `npm install everyinfra`）。
