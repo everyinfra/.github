@@ -22,6 +22,7 @@
 <a href="https://github.com/everyinfra/everyinfra-agent-plugins"><img src="https://img.shields.io/badge/Agent_plugin-2F363D?style=for-the-badge&logo=github&logoColor=white" alt="Agent plugin"></a>
 <a href="https://www.npmjs.com/package/n8n-nodes-everyinfra"><img src="https://img.shields.io/badge/n8n_Node_0.2.4-EA4B71?style=for-the-badge" alt="n8n Node"></a>
 <a href="https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk"><img src="https://img.shields.io/badge/Chrome_Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Chrome Extension"></a>
+<a href="https://addons.mozilla.org/addon/everyinfra-json-mcp/"><img src="https://img.shields.io/badge/Firefox_Add--on-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Official Firefox Add-on"></a>
 <a href="https://marketplace.dify.ai/plugins/everyinfra/everyinfra"><img src="https://img.shields.io/badge/Dify_Marketplace-155EEF?style=for-the-badge" alt="Official Dify Plugin"></a>
 
 ```bash
@@ -40,7 +41,7 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 | [Search](https://everyinfra.com/en/market/search-seo?ref=d1-org-search-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_search) | 17 web search, read, map & crawl tools with source links |
 | [AI](https://everyinfra.com/en/market/ai?ref=d1-org-ai-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_ai) | OpenAI-compatible chat completions, free after a top-up |
 | [Cloud CLI](https://github.com/everyinfra/everyinfra-cli) | Official `@everyinfra/cli` (Node & PyPI `uvx`) + 8 AI Agent Skills & 10-host `setup --agent` — zero local Chrome or personal cookies |
-| [Chrome Extension](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk) | Official **EveryInfra: Page Data to JSON & MCP** Chrome extension — turn any live page into structured JSON or MCP snippets |
+| [Chrome & Firefox Extensions](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk) ([Firefox](https://addons.mozilla.org/addon/everyinfra-json-mcp/)) | Official **EveryInfra: Page Data to JSON & MCP** Chrome extension — turn any live page into structured JSON or MCP snippets |
 | [n8n Node](https://github.com/everyinfra/n8n-nodes-everyinfra) | Official `n8n-nodes-everyinfra@0.2.4` community node & AI Agent tool with flat zero-JSON inputs and async job polling |
 
 <!-- rq223-listed -->
@@ -97,7 +98,7 @@ Full bios: education, previous roles and what each person owns at EveryInfra →
 <details>
 <summary><b>SDK releases and open-source tools</b></summary>
 
-- [Official Chrome Extension (`EveryInfra: Page Data to JSON & MCP`)](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk): One-click structured JSON extraction & MCP config generator right in Chrome.
+- [Official Browser Extensions (`EveryInfra: Page Data to JSON & MCP`)](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk) ([Firefox Add-on](https://addons.mozilla.org/addon/everyinfra-json-mcp/)): One-click structured JSON extraction & MCP config generator right in Chrome.
 - [Official Cloud CLI (`@everyinfra/cli`)](https://github.com/everyinfra/everyinfra-cli): Node (`npx @everyinfra/cli`) & Python (`uvx everyinfra-cli`) cloud CLI with 8 AI Agent Skills and 10-host `everyinfra setup --agent`.
 - [n8n Community Node (`n8n-nodes-everyinfra@0.2.4`)](https://github.com/everyinfra/n8n-nodes-everyinfra): Official n8n node & AI Agent tool with SLSA v1 provenance.
 - [AI Framework SDKs (PyPI)](https://everyinfra.com/en/docs?ref=d1-org-sdk-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=sdk_docs): **15 official PyPI packages** — `langchain-everyinfra`, `crewai-everyinfra`, `llama-index-tools-everyinfra`, `everyinfra-haystack`, `openai-agents-everyinfra`, `pydantic-ai-everyinfra`, `autogen-everyinfra`, `semantic-kernel-everyinfra`, `google-adk-everyinfra`, `smolagents-everyinfra`, `dspy-everyinfra`, `strands-everyinfra`, `agno-everyinfra`, `everyinfra-cli`, and core `everyinfra` (plus `npm install everyinfra`).
