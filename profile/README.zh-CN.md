@@ -5,7 +5,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="面向 AI Agent 的公开网页 JSON。一只线条蜘蛛走过小红书笔记、TikTok 视频和亚马逊商品页，脚落到的字段逐字打成 JSON。171 个平台 1,753 项数据能力、9 平台垂直视频转写、17 个搜索工具和 AI 接口，一个 API Key 全部可用。" src="assets/hero-light.svg" width="100%">
+    <img alt="面向 AI Agent 的公开网页 JSON。一只线条蜘蛛走过小红书笔记、TikTok 视频和亚马逊商品页，脚落到的字段逐字打成 JSON。176 个平台 1,785 项数据能力、9 平台垂直视频转写、17 个搜索工具和 AI 接口，一个 API Key 全部可用。" src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
@@ -33,7 +33,7 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 
 | 产品 | 能做什么 |
 | --- | --- |
-| [数据](https://everyinfra.com/market?ref=d1-org-data-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data_zh) | 171 个平台 1,753 项能力，按量美元每千次 $0.56 起（支持单 Key 花费上限与 RPM 限流） |
+| [数据](https://everyinfra.com/market?ref=d1-org-data-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data_zh) | 176 个平台 1,785 项能力，按量美元每千次 $0.56 起（支持单 Key 花费上限与 RPM 限流） |
 | [视频转写](https://everyinfra.com/en/youtube-api?ref=d1-org-video-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_video_zh) | 9 大视频平台按平台垂直字幕/转写（YouTube / TikTok / 抖音 / B 站 / X / Reddit / Facebook / LinkedIn / 优酷）：原生字幕 $0.56/千次，长视频 ASR $2.50/千分钟 |
 | [搜索](https://everyinfra.com/en/market/search-seo?ref=d1-org-search-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_search_zh) | 17 个网页搜索与 Markdown 抓取工具，结果带来源链接 |
 | [AI](https://everyinfra.com/en/market/ai?ref=d1-org-ai-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_ai_zh) | <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI 兼容的对话接口，充值后免费用 |
