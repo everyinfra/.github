@@ -67,29 +67,18 @@ Los dos gráficos se regeneran cada día: el primero con los catálogos en vivo 
   <img alt="Commits por día en todos los repositorios de EveryInfra y versiones por semana" src="assets/readme-stats/activity-es-light.svg" width="100%">
 </picture>
 
-## Equipo
+## Equipo de ingeniería
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/team-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/team-light.svg">
-  <img alt="Equipo de EveryInfra: Echo, Founder & CEO, se graduó en la Universidad de Columbia y trabajó antes en Databricks; Hacking, Lead Engineer, se graduó en la Universidad de Columbia y trabajó antes en Amazon y Stripe; everyinfra, Lead Engineer, se graduó en la Universidad de Harvard y trabajó antes en ByteDance (negocio internacional) y Oracle." src="assets/team-light.svg" width="100%">
-</picture>
+EveryInfra es un equipo de 26 personas en Santa Clara y Singapur. El mismo equipo desarrolla, prueba y publica la pasarela, la facturación, los pipelines de datos, la consola, la documentación y los SDK.
 
-<!-- team-members -->
-Ingenieros e investigadores que construyen y operan EveryInfra junto a los tres fundadores:
-
-| Área | Personas |
+| Qué probamos | Cómo |
 |---|---|
-| Ingeniería de pruebas | Marcus Chen (responsable) · Priya Raghavan · Jake Morrison · Vivian Zhang · Diego Ramírez · Sam Okafor |
-| Investigación de datos | Dr. Hannah Kessler · Kenji Watanabe · Sofia Almeida · Ravi Patel · Dr. Elena Petrova |
-| Plataforma y backend | Alex Kim · Neha Gupta · Tom Bradley |
-| Núcleo de extracción | Lucas Ferreira · CT Tang |
-| Antibots | Nadia Hassan |
-| Frontend y producto | Grace Liu · Ollie Bennett · Marta Kowalska |
-| SRE y seguridad | Ben Ortiz · Felix Novak |
-| IA | Jun-seo Park |
+| Cargos y reembolsos | Antes de cada lanzamiento se repiten las pruebas de saldo, cargos y reembolsos. Si una falla, no se publica. |
+| Descripción de las API | La documentación, los SDK y el MCP deben describir la misma API. Si no coinciden, no se publica. |
+| Datos devueltos | Comprobamos los campos con muestras para detectar cambios en las plataformas. |
+| Tras la publicación | Las páginas de las API muestran la tasa de éxito de las últimas 24 horas. |
 
-Biografías completas: formación, puestos anteriores y de qué se encarga cada persona en EveryInfra → [TEAM.es.md](https://github.com/everyinfra/.github/blob/main/profile/TEAM.es.md)
+[Sobre EveryInfra](https://everyinfra.com/es/about) · Compras y gran volumen: sales@everyinfra.com · Problemas de seguridad: security@everyinfra.com
 
 <details>
 <summary><b>Versiones del SDK y herramientas de código abierto</b></summary>

@@ -71,29 +71,18 @@ Both charts are regenerated every day: the first from the live catalogs, the sec
   <img alt="Commits per day across all EveryInfra repositories and releases per week" src="assets/readme-stats/activity-en-light.svg" width="100%">
 </picture>
 
-## Team
+## Engineering team
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/team-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/team-light.svg">
-  <img alt="EveryInfra team: Echo, Founder and CEO, graduated from Columbia University, previously at Databricks; Hacking, Lead Engineer, graduated from Columbia University, previously at Amazon and Stripe; everyinfra, Lead Engineer, graduated from Harvard University, previously at ByteDance (international business) and Oracle." src="assets/team-light.svg" width="100%">
-</picture>
+EveryInfra is built by a team of 26 in Santa Clara and Singapore. The same team builds, tests and ships the gateway, billing, the data pipelines, the console, the docs and the SDKs.
 
-<!-- team-members -->
-Engineers and researchers who build and run EveryInfra with the three founders:
-
-| Area | People |
+| What we check | How |
 |---|---|
-| Test engineering | Marcus Chen (lead) · Priya Raghavan · Jake Morrison · Vivian Zhang · Diego Ramírez · Sam Okafor |
-| Data research | Dr. Hannah Kessler · Kenji Watanabe · Sofia Almeida · Ravi Patel · Dr. Elena Petrova |
-| Platform and backend | Alex Kim · Neha Gupta · Tom Bradley |
-| Scraping core | Lucas Ferreira · CT Tang |
-| Anti-bot | Nadia Hassan |
-| Frontend and product | Grace Liu · Ollie Bennett · Marta Kowalska |
-| SRE and security | Ben Ortiz · Felix Novak |
-| AI | Jun-seo Park |
+| Charges and refunds | Regression tests for balances, charges and refunds run before every release. If one fails, the release stops. |
+| API descriptions | The docs, SDKs and MCP have to describe the same API. If they disagree, the release stops. |
+| Returned data | We check fields against samples to catch platform redesigns. |
+| After launch | API pages show the success rate over the last 24 hours. |
 
-Full bios: education, previous roles and what each person owns at EveryInfra → [TEAM.md](https://github.com/everyinfra/.github/blob/main/profile/TEAM.md)
+[About EveryInfra](https://everyinfra.com/en/about) · Purchasing and high volume: sales@everyinfra.com · Security issues: security@everyinfra.com
 
 <details>
 <summary><b>SDK releases and open-source tools</b></summary>

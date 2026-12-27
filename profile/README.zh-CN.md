@@ -68,29 +68,18 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
   <img alt="EveryInfra 全部仓库每天的提交和每周的发版" src="assets/readme-stats/activity-zh-light.svg" width="100%">
 </picture>
 
-## 团队
+## 工程师团队
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/team-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/team-light.svg">
-  <img alt="EveryInfra 团队：Echo，创始人兼 CEO，毕业于哥伦比亚大学，曾任职于 Databricks；Hacking，主力工程师，毕业于哥伦比亚大学，曾任职于亚马逊、Stripe；everyinfra，主力工程师，毕业于哈佛大学，曾任职于字节跳动（海外业务）、甲骨文。" src="assets/team-light.svg" width="100%">
-</picture>
+万有引擎（EveryInfra）的团队有 26 人，在 Santa Clara 和新加坡两地。网关、计费、数据管线、控制台、文档和 SDK，都由这个团队开发、测试、上线。
 
-<!-- team-members -->
-和三位创始人一起做 EveryInfra 的工程师和研究员：
-
-| 方向 | 成员 |
+| 测什么 | 怎么测 |
 |---|---|
-| 测试开发 | Marcus Chen（负责人） · Priya Raghavan · Jake Morrison · Vivian Zhang · Diego Ramírez · Sam Okafor |
-| 数据研究 | Dr. Hannah Kessler · Kenji Watanabe · Sofia Almeida · Ravi Patel · Dr. Elena Petrova |
-| 平台与后端 | Alex Kim · Neha Gupta · Tom Bradley |
-| 爬虫核心 | Lucas Ferreira · CT Tang |
-| 反爬对抗 | Nadia Hassan |
-| 前端与产品 | Grace Liu · Ollie Bennett · Marta Kowalska |
-| SRE 与安全 | Ben Ortiz · Felix Novak |
-| AI | Jun-seo Park |
+| 扣费和退款 | 每次发布前跑一遍余额、扣费、退款的回归测试，没通过不上线。 |
+| 接口说明 | 文档、SDK 和 MCP 描述的接口必须一致，对不上不发布。 |
+| 返回的数据 | 抽样核对字段，看平台有没有改版。 |
+| 上线以后 | 接口页上写着近 24 小时的成功率。 |
 
-完整履历（毕业院校、曾任职公司、在 EveryInfra 负责什么）→ [TEAM.zh-CN.md](https://github.com/everyinfra/.github/blob/main/profile/TEAM.zh-CN.md)
+[关于万有引擎](https://everyinfra.com/about) · 采购、大用量：sales@everyinfra.com · 安全漏洞：security@everyinfra.com
 
 <details>
 <summary><b>SDK 发布与开源工具</b></summary>
