@@ -5,7 +5,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="面向 AI Agent 的公开网页 JSON。一只线条蜘蛛走过小红书笔记、TikTok 视频和亚马逊商品页，脚落到的字段逐字打成 JSON。180 个平台 1,835 项数据能力、9 平台垂直视频转写、17 个搜索工具和 AI 接口，一个 API Key 全部可用。" src="assets/hero-light.svg" width="100%">
+    <img alt="面向 AI Agent 的公开网页 JSON。一只线条蜘蛛走过小红书笔记、TikTok 视频和亚马逊商品页，脚落到的字段逐字打成 JSON。182 个平台 1,844 项数据能力、9 平台垂直视频转写、17 个搜索工具和 AI 接口，一个 API Key 全部可用。" src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
@@ -17,7 +17,7 @@
 <a href="https://everyinfra.com/docs?ref=d1-org-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_get_key_zh#quickstart"><img src="https://img.shields.io/badge/获取_API_Key-0F766E?style=for-the-badge" alt="获取 API Key"></a>
 <a href="https://everyinfra.com/docs?ref=d1-org-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_docs_zh"><img src="https://img.shields.io/badge/文档-2F363D?style=for-the-badge" alt="文档"></a>
 <a href="https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/i18n/README.zh-CN.md"><img src="https://img.shields.io/badge/Agent_插件-2F363D?style=for-the-badge&logo=github&logoColor=white" alt="Agent 插件"></a>
-<a href="https://www.npmjs.com/package/n8n-nodes-everyinfra"><img src="https://img.shields.io/badge/n8n_节点_0.2.7-EA4B71?style=for-the-badge" alt="n8n 节点"></a>
+<a href="https://www.npmjs.com/package/n8n-nodes-everyinfra"><img src="https://img.shields.io/badge/n8n_节点_0.2.8-EA4B71?style=for-the-badge" alt="n8n 节点"></a>
 <a href="https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk"><img src="https://img.shields.io/badge/官方_Chrome_扩展-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="官方 Chrome 扩展"></a>
 <a href="https://addons.mozilla.org/addon/everyinfra-json-mcp/"><img src="https://img.shields.io/badge/官方_Firefox_扩展-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="官方 Firefox 扩展"></a>
 <a href="https://marketplace.dify.ai/plugins/everyinfra/everyinfra"><img src="https://img.shields.io/badge/Dify_官方插件商店-155EEF?style=for-the-badge" alt="Dify 官方插件"></a>
@@ -33,7 +33,7 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 
 | 产品 | 能做什么 |
 | --- | --- |
-| [数据](https://everyinfra.com/market?ref=d1-org-data-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data_zh) | 180 个平台 1,835 项能力，按量美元每千次 $0.56 起（支持单 Key 花费上限与 RPM 限流） |
+| [数据](https://everyinfra.com/market?ref=d1-org-data-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data_zh) | 182 个平台 1,844 项能力，按量美元每千次 $0.56 起（支持单 Key 花费上限与 RPM 限流） |
 | [视频转写](https://everyinfra.com/en/youtube-api?ref=d1-org-video-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_video_zh) | 9 大视频平台按平台垂直字幕/转写（YouTube / TikTok / 抖音 / B 站 / X / Reddit / Facebook / LinkedIn / 优酷）：原生字幕 $0.56/千次，长视频 ASR $2.50/千分钟 |
 | [搜索](https://everyinfra.com/en/market/search-seo?ref=d1-org-search-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_search_zh) | 17 个网页搜索与 Markdown 抓取工具，结果带来源链接 |
 | [AI](https://everyinfra.com/en/market/ai?ref=d1-org-ai-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_ai_zh) | <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI 兼容的对话接口，充值后免费用 |

@@ -5,7 +5,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="La web pública en JSON para agentes de IA. Una araña de líneas recorre una nota de Xiaohongshu, un vídeo de TikTok y un producto de Amazon; cada campo que pisa se escribe como JSON. 1.835 APIs de datos en 180 plataformas, transcripciones nativas de vídeo, 17 herramientas de búsqueda y una API de IA con una sola API key." src="assets/hero-light.svg" width="100%">
+    <img alt="La web pública en JSON para agentes de IA. Una araña de líneas recorre una nota de Xiaohongshu, un vídeo de TikTok y un producto de Amazon; cada campo que pisa se escribe como JSON. 1.844 APIs de datos en 182 plataformas, transcripciones nativas de vídeo, 17 herramientas de búsqueda y una API de IA con una sola API key." src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
@@ -17,7 +17,7 @@
 <a href="https://everyinfra.com/es/docs?ref=d1-org-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_get_key_es#quickstart"><img src="https://img.shields.io/badge/Obtener_clave_API-0F766E?style=for-the-badge" alt="Obtener clave API"></a>
 <a href="https://everyinfra.com/es/docs?ref=d1-org-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_docs_es"><img src="https://img.shields.io/badge/Documentación-2F363D?style=for-the-badge" alt="Documentación"></a>
 <a href="https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/i18n/README.es.md"><img src="https://img.shields.io/badge/Plugin_para_agentes-2F363D?style=for-the-badge&logo=github&logoColor=white" alt="Plugin para agentes"></a>
-<a href="https://www.npmjs.com/package/n8n-nodes-everyinfra"><img src="https://img.shields.io/badge/n8n_Node_0.2.7-EA4B71?style=for-the-badge" alt="n8n Node"></a>
+<a href="https://www.npmjs.com/package/n8n-nodes-everyinfra"><img src="https://img.shields.io/badge/n8n_Node_0.2.8-EA4B71?style=for-the-badge" alt="n8n Node"></a>
 <a href="https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk"><img src="https://img.shields.io/badge/Chrome_Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Extensión oficial de Chrome"></a>
 <a href="https://addons.mozilla.org/addon/everyinfra-json-mcp/"><img src="https://img.shields.io/badge/Firefox_Add--on-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Complemento oficial de Firefox"></a>
 <a href="https://marketplace.dify.ai/plugins/everyinfra/everyinfra"><img src="https://img.shields.io/badge/Dify_Marketplace-155EEF?style=for-the-badge" alt="Plugin oficial de Dify"></a>
@@ -33,7 +33,7 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 
 | Producto | Qué obtienes |
 | --- | --- |
-| [Datos](https://everyinfra.com/es/market?ref=d1-org-data-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data_es) | 1.835 capacidades en 180 plataformas, pago por uso en USD desde $0.56 por cada 1.000 llamadas (límites de gasto y RPM por clave) |
+| [Datos](https://everyinfra.com/es/market?ref=d1-org-data-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data_es) | 1.844 capacidades en 182 plataformas, pago por uso en USD desde $0.56 por cada 1.000 llamadas (límites de gasto y RPM por clave) |
 | [Transcripciones](https://everyinfra.com/en/youtube-api?ref=d1-org-video-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_video_es) | Transcripciones nativas en 9 plataformas (YouTube, TikTok, Douyin, Bilibili, X, Reddit, Facebook, LinkedIn, Youku): $0.56/1K subtítulos nativos; $2.50/1K min ASR |
 | [Búsqueda](https://everyinfra.com/en/market/search-seo?ref=d1-org-search-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_search_es) | 17 herramientas de búsqueda web, lectura Markdown y rastreo con enlaces a la fuente |
 | [IA](https://everyinfra.com/en/market/ai?ref=d1-org-ai-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_ai_es) | Chat compatible con <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI, gratis después de una recarga |
