@@ -8,7 +8,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="The public web, as JSON, for AI agents. A line spider walks across a Xiaohongshu note, a TikTok video and an Amazon product; each field it lands on is typed out as JSON. 1,872 data APIs across 183 platforms, platform-native video transcripts, 17 search tools and an AI API with one API key." src="assets/hero-light.svg" width="100%">
+    <img alt="The public web, as JSON, for AI agents. A line spider walks across a Xiaohongshu note, a TikTok video and an Amazon product; each field it lands on is typed out as JSON. 1,903 data APIs across 184 platforms, platform-native video transcripts, 17 search tools and an AI API with one API key." src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
@@ -20,7 +20,7 @@
 <a href="https://everyinfra.com/en/docs?ref=d1-org-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_get_key#quickstart"><img src="https://img.shields.io/badge/Get_API_key-0F766E?style=for-the-badge" alt="Get API key"></a>
 <a href="https://everyinfra.com/en/docs?ref=d1-org-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_docs"><img src="https://img.shields.io/badge/Docs-2F363D?style=for-the-badge" alt="Docs"></a>
 <a href="https://github.com/everyinfra/everyinfra-agent-plugins"><img src="https://img.shields.io/badge/Agent_plugin-2F363D?style=for-the-badge&logo=github&logoColor=white" alt="Agent plugin"></a>
-<a href="https://www.npmjs.com/package/n8n-nodes-everyinfra"><img src="https://img.shields.io/badge/n8n_Node_0.2.10-EA4B71?style=for-the-badge" alt="n8n Node"></a>
+<a href="https://www.npmjs.com/package/n8n-nodes-everyinfra"><img src="https://img.shields.io/badge/n8n_Node_0.2.11-EA4B71?style=for-the-badge" alt="n8n Node"></a>
 <a href="https://badges.n8n.io/954ad268-fdc3-4491-8810-1a9c19dab55f"><img src="https://img.shields.io/badge/n8n-Verified_Node_Partner-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n Official Verified Node Partner"></a>
 <a href="https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk"><img src="https://img.shields.io/badge/Chrome_Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Chrome Extension"></a>
 <a href="https://addons.mozilla.org/addon/everyinfra-json-mcp/"><img src="https://img.shields.io/badge/Firefox_Add--on-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Official Firefox Add-on"></a>
@@ -37,7 +37,7 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 
 | Product | What you get |
 | --- | --- |
-| [Data](https://everyinfra.com/en/market?ref=d1-org-data-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data) | 1,872 capabilities across 183 platforms, pay-as-you-go USD from $0.56 per 1,000 calls (per-key spend caps & RPM limits) |
+| [Data](https://everyinfra.com/en/market?ref=d1-org-data-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data) | 1,903 capabilities across 184 platforms, pay-as-you-go USD from $0.56 per 1,000 calls (per-key spend caps & RPM limits) |
 | [Video Transcripts](https://everyinfra.com/en/youtube-api?ref=d1-org-video-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_video) | Platform-native transcripts across 9 video platforms (YouTube, TikTok, Douyin, Bilibili, X, Reddit, Facebook, LinkedIn, Youku): $0.56/1K native captions; $2.50/1K min long-video ASR |
 | [Search](https://everyinfra.com/en/market/search-seo?ref=d1-org-search-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_search) | 17 web search, read, map & crawl tools with source links |
 | [AI](https://everyinfra.com/en/market/ai?ref=d1-org-ai-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_ai) | OpenAI-compatible chat completions, free after a top-up |
