@@ -20,7 +20,8 @@
 <a href="https://everyinfra.com/en/docs?ref=d1-org-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_get_key#quickstart"><img src="https://img.shields.io/badge/Get_API_key-0F766E?style=for-the-badge" alt="Get API key"></a>
 <a href="https://everyinfra.com/en/docs?ref=d1-org-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_docs"><img src="https://img.shields.io/badge/Docs-2F363D?style=for-the-badge" alt="Docs"></a>
 <a href="https://github.com/everyinfra/everyinfra-agent-plugins"><img src="https://img.shields.io/badge/Agent_plugin-2F363D?style=for-the-badge&logo=github&logoColor=white" alt="Agent plugin"></a>
-<a href="https://www.npmjs.com/package/n8n-nodes-everyinfra"><img src="https://img.shields.io/badge/n8n_Node_0.2.9-EA4B71?style=for-the-badge" alt="n8n Node"></a>
+<a href="https://www.npmjs.com/package/n8n-nodes-everyinfra"><img src="https://img.shields.io/badge/n8n_Node_0.2.10-EA4B71?style=for-the-badge" alt="n8n Node"></a>
+<a href="https://badges.n8n.io/954ad268-fdc3-4491-8810-1a9c19dab55f"><img src="https://img.shields.io/badge/n8n-Verified_Node_Partner-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n Official Verified Node Partner"></a>
 <a href="https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk"><img src="https://img.shields.io/badge/Chrome_Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Chrome Extension"></a>
 <a href="https://addons.mozilla.org/addon/everyinfra-json-mcp/"><img src="https://img.shields.io/badge/Firefox_Add--on-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Official Firefox Add-on"></a>
 <a href="https://marketplace.dify.ai/plugins/everyinfra/everyinfra"><img src="https://img.shields.io/badge/Dify_Marketplace-155EEF?style=for-the-badge" alt="Official Dify Plugin"></a>

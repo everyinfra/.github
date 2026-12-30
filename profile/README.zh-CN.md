@@ -17,7 +17,8 @@
 <a href="https://everyinfra.com/docs?ref=d1-org-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_get_key_zh#quickstart"><img src="https://img.shields.io/badge/获取_API_Key-0F766E?style=for-the-badge" alt="获取 API Key"></a>
 <a href="https://everyinfra.com/docs?ref=d1-org-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=btn_docs_zh"><img src="https://img.shields.io/badge/文档-2F363D?style=for-the-badge" alt="文档"></a>
 <a href="https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/i18n/README.zh-CN.md"><img src="https://img.shields.io/badge/Agent_插件-2F363D?style=for-the-badge&logo=github&logoColor=white" alt="Agent 插件"></a>
-<a href="https://www.npmjs.com/package/n8n-nodes-everyinfra"><img src="https://img.shields.io/badge/n8n_节点_0.2.9-EA4B71?style=for-the-badge" alt="n8n 节点"></a>
+<a href="https://www.npmjs.com/package/n8n-nodes-everyinfra"><img src="https://img.shields.io/badge/n8n_节点_0.2.10-EA4B71?style=for-the-badge" alt="n8n 节点"></a>
+<a href="https://badges.n8n.io/954ad268-fdc3-4491-8810-1a9c19dab55f"><img src="https://img.shields.io/badge/n8n-Verified_Node_Partner-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n Official Verified Node Partner"></a>
 <a href="https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk"><img src="https://img.shields.io/badge/官方_Chrome_扩展-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="官方 Chrome 扩展"></a>
 <a href="https://addons.mozilla.org/addon/everyinfra-json-mcp/"><img src="https://img.shields.io/badge/官方_Firefox_扩展-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="官方 Firefox 扩展"></a>
 <a href="https://marketplace.dify.ai/plugins/everyinfra/everyinfra"><img src="https://img.shields.io/badge/Dify_官方插件商店-155EEF?style=for-the-badge" alt="Dify 官方插件"></a>
