@@ -1,4 +1,3 @@
-<!-- SPEC-banner -->
 <p align="center"><img alt="EveryInfra：公开网页数据，JSON 直出，给 AI 应用和智能体用" src="assets/banner-zh.jpg" width="100%"></p>
 
 <p>
@@ -42,14 +41,13 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 | [Chrome / Firefox 扩展](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk)（[Firefox](https://addons.mozilla.org/addon/everyinfra-json-mcp/)） | 官方 **EveryInfra: Page Data to JSON & MCP** 浏览器扩展，一键把当前网页转结构化 JSON 与 MCP 配置 |
 | [n8n 节点](https://github.com/everyinfra/n8n-nodes-everyinfra) | 官方 `n8n-nodes-everyinfra@0.2.4` 社区节点与 AI Agent 工具（扁平零 JSON 表单 + 异步轮询） |
 
-<!-- SPEC-listed -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/listed-zh-dark.jpg">
   <source media="(prefers-color-scheme: light)" srcset="assets/listed-zh-light.jpg">
   <img alt="已上架 9 家平台: ModelScope, Cursor, MCP Registry, Glama, ClawHub, LobeHub, Qoder, RapidAPI, integrations.sh" src="assets/listed-zh-light.jpg" width="100%">
 </picture>
 
-<p align="center"><a href="https://modelscope.cn/mcp/servers/xiaoyuaimaomao/EveryInfra"><img src="assets/launch-cards/modelscope-zh.webp" width="33.33%" alt="EveryInfra 已上架 ModelScope"></a><a href="https://cursor.directory/plugins/everyinfra-tiktok-instagram-amazon-data"><img src="assets/launch-cards/cursor-zh.webp" width="33.33%" alt="EveryInfra 已上架 Cursor Directory"></a><a href="https://clawhub.ai/skills/everyinfra"><img src="assets/launch-cards/clawhub-zh.webp" width="33.33%" alt="EveryInfra 已上架 ClawHub"></a><a href="https://registry.modelcontextprotocol.io/v0/servers?search=everyinfra"><img src="assets/launch-cards/mcp-registry-zh.webp" width="33.33%" alt="EveryInfra 已上架 MCP Registry"></a><a href="https://glama.ai/mcp/connectors/io.github.everyinfra/everyinfra"><img src="assets/launch-cards/glama-zh.webp" width="33.33%" alt="EveryInfra 已上架 Glama"></a><a href="https://lobehub.com/zh/mcp/everyinfra"><img src="assets/launch-cards/lobehub-zh.webp" width="33.33%" alt="EveryInfra 已上架 LobeHub"></a><a href="https://qoder.com/en/marketplace/skill?id=ed671cc1-a1c5-400e-9179-9fa7c097a3da"><img src="assets/launch-cards/qoder-zh.webp" width="33.33%" alt="EveryInfra 已上架 Qoder"></a><a href="https://rapidapi.com/everyinfra/api/xiaohongshu-rednote-scraper-api"><img src="assets/launch-cards/rapidapi-zh.webp" width="33.33%" alt="EveryInfra 已上架 RapidAPI"></a><a href="https://integrations.sh/everyinfra.com"><img src="assets/launch-cards/integrations-sh-zh.webp" width="33.33%" alt="EveryInfra 已上架 integrations.sh"></a></p>
+<p align="center"><a href="https://everyinfra.com/mcp-server?ref=d1-gh-org-zh-0101"><img src="assets/launch-cards/modelscope-zh.webp" width="33.33%" alt="EveryInfra 已上架 ModelScope"></a><a href="https://cursor.directory/plugins/everyinfra-tiktok-instagram-amazon-data"><img src="assets/launch-cards/cursor-zh.webp" width="33.33%" alt="EveryInfra 已上架 Cursor Directory"></a><a href="https://clawhub.ai/skills/everyinfra"><img src="assets/launch-cards/clawhub-zh.webp" width="33.33%" alt="EveryInfra 已上架 ClawHub"></a><a href="https://registry.modelcontextprotocol.io/v0/servers?search=everyinfra"><img src="assets/launch-cards/mcp-registry-zh.webp" width="33.33%" alt="EveryInfra 已上架 MCP Registry"></a><a href="https://everyinfra.com/xiaohongshu-api?ref=d1-gh-org-zh-0101"><img src="assets/launch-cards/glama-zh.webp" width="33.33%" alt="EveryInfra 已上架 Glama"></a><a href="https://lobehub.com/zh/mcp/everyinfra"><img src="assets/launch-cards/lobehub-zh.webp" width="33.33%" alt="EveryInfra 已上架 LobeHub"></a><a href="https://qoder.com/en/marketplace/skill?id=ed671cc1-a1c5-400e-9179-9fa7c097a3da"><img src="assets/launch-cards/qoder-zh.webp" width="33.33%" alt="EveryInfra 已上架 Qoder"></a><a href="https://everyinfra.com/xiaohongshu-api?ref=d1-gh-org-zh-0101"><img src="assets/launch-cards/rapidapi-zh.webp" width="33.33%" alt="EveryInfra 已上架 RapidAPI"></a><a href="https://integrations.sh/everyinfra.com"><img src="assets/launch-cards/integrations-sh-zh.webp" width="33.33%" alt="EveryInfra 已上架 integrations.sh"></a></p>
 
 ## 实时数字与活跃度
 

@@ -1,7 +1,6 @@
 <!-- ph-launch-banner -->
 > **We launched on Product Hunt on December 12.** Try it and tell us what to add next: https://www.producthunt.com/posts/everyinfra
 
-<!-- SPEC-banner -->
 <p align="center"><img alt="EveryInfra — The public web, as JSON, for AI applications and agents" src="assets/banner-en.jpg" width="100%"></p>
 
 <p>
@@ -45,14 +44,13 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 | [Chrome & Firefox Extensions](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk) ([Firefox](https://addons.mozilla.org/addon/everyinfra-json-mcp/)) | Official **EveryInfra: Page Data to JSON & MCP** Chrome extension — turn any live page into structured JSON or MCP snippets |
 | [n8n Node](https://github.com/everyinfra/n8n-nodes-everyinfra) | Official `n8n-nodes-everyinfra@0.2.4` community node & AI Agent tool with flat zero-JSON inputs and async job polling |
 
-<!-- SPEC-listed -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/listed-en-dark.jpg">
   <source media="(prefers-color-scheme: light)" srcset="assets/listed-en-light.jpg">
   <img alt="Listed on 9 directories: ModelScope, Cursor, MCP Registry, Glama, ClawHub, LobeHub, Qoder, RapidAPI, integrations.sh" src="assets/listed-en-light.jpg" width="100%">
 </picture>
 
-<p align="center"><a href="https://modelscope.cn/mcp/servers/xiaoyuaimaomao/EveryInfra"><img src="assets/launch-cards/modelscope-en.webp" width="33.33%" alt="EveryInfra on ModelScope"></a><a href="https://cursor.directory/plugins/everyinfra-tiktok-instagram-amazon-data"><img src="assets/launch-cards/cursor-en.webp" width="33.33%" alt="EveryInfra on Cursor Directory"></a><a href="https://clawhub.ai/skills/everyinfra"><img src="assets/launch-cards/clawhub-en.webp" width="33.33%" alt="EveryInfra on ClawHub"></a><a href="https://registry.modelcontextprotocol.io/v0/servers?search=everyinfra"><img src="assets/launch-cards/mcp-registry-en.webp" width="33.33%" alt="EveryInfra on MCP Registry"></a><a href="https://glama.ai/mcp/connectors/io.github.everyinfra/everyinfra"><img src="assets/launch-cards/glama-en.webp" width="33.33%" alt="EveryInfra on Glama"></a><a href="https://lobehub.com/mcp/everyinfra"><img src="assets/launch-cards/lobehub-en.webp" width="33.33%" alt="EveryInfra on LobeHub"></a><a href="https://qoder.com/en/marketplace/skill?id=ed671cc1-a1c5-400e-9179-9fa7c097a3da"><img src="assets/launch-cards/qoder-en.webp" width="33.33%" alt="EveryInfra on Qoder"></a><a href="https://rapidapi.com/everyinfra/api/xiaohongshu-rednote-scraper-api"><img src="assets/launch-cards/rapidapi-en.webp" width="33.33%" alt="EveryInfra on RapidAPI"></a><a href="https://integrations.sh/everyinfra.com"><img src="assets/launch-cards/integrations-sh-en.webp" width="33.33%" alt="EveryInfra on integrations.sh"></a></p>
+<p align="center"><a href="https://everyinfra.com/en/mcp-server?ref=d1-gh-org-0101"><img src="assets/launch-cards/modelscope-en.webp" width="33.33%" alt="EveryInfra on ModelScope"></a><a href="https://cursor.directory/plugins/everyinfra-tiktok-instagram-amazon-data"><img src="assets/launch-cards/cursor-en.webp" width="33.33%" alt="EveryInfra on Cursor Directory"></a><a href="https://clawhub.ai/skills/everyinfra"><img src="assets/launch-cards/clawhub-en.webp" width="33.33%" alt="EveryInfra on ClawHub"></a><a href="https://registry.modelcontextprotocol.io/v0/servers?search=everyinfra"><img src="assets/launch-cards/mcp-registry-en.webp" width="33.33%" alt="EveryInfra on MCP Registry"></a><a href="https://everyinfra.com/en/xiaohongshu-api?ref=d1-gh-org-0101"><img src="assets/launch-cards/glama-en.webp" width="33.33%" alt="EveryInfra on Glama"></a><a href="https://lobehub.com/mcp/everyinfra"><img src="assets/launch-cards/lobehub-en.webp" width="33.33%" alt="EveryInfra on LobeHub"></a><a href="https://qoder.com/en/marketplace/skill?id=ed671cc1-a1c5-400e-9179-9fa7c097a3da"><img src="assets/launch-cards/qoder-en.webp" width="33.33%" alt="EveryInfra on Qoder"></a><a href="https://everyinfra.com/en/xiaohongshu-api?ref=d1-gh-org-0101"><img src="assets/launch-cards/rapidapi-en.webp" width="33.33%" alt="EveryInfra on RapidAPI"></a><a href="https://integrations.sh/everyinfra.com"><img src="assets/launch-cards/integrations-sh-en.webp" width="33.33%" alt="EveryInfra on integrations.sh"></a></p>
 
 ## Live numbers and activity
 
