@@ -4,7 +4,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="La web pública en JSON para agentes de IA. Una araña de líneas recorre una nota de Xiaohongshu, un vídeo de TikTok y un producto de Amazon; cada campo que pisa se escribe como JSON. 1.844 APIs de datos en 184 plataformas, transcripciones nativas de vídeo, 17 herramientas de búsqueda y una API de IA con una sola API key." src="assets/hero-light.svg" width="100%">
+    <img alt="La web pública en JSON para agentes de IA. Una araña de líneas recorre una nota de Xiaohongshu, un vídeo de TikTok y un producto de Amazon; cada campo que pisa se escribe como JSON. 1,914 APIs de datos en 184 plataformas, transcripciones nativas de vídeo, 17 herramientas de búsqueda y una API de IA con una sola API key." src="assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
@@ -33,12 +33,16 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 
 | Producto | Qué obtienes |
 | --- | --- |
-| [Datos](https://everyinfra.com/es/market?ref=d1-org-data-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data_es) | 1.844 capacidades en 184 plataformas, pago por uso en USD desde $0.56 por cada 1.000 llamadas (límites de gasto y RPM por clave) |
+| [Datos](https://everyinfra.com/es/market?ref=d1-org-data-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_data_es) | 1,914 capacidades en 184 plataformas, pago por uso en USD desde $0.56 por cada 1.000 llamadas (límites de gasto y RPM por clave) |
 | [Transcripciones](https://everyinfra.com/en/youtube-api?ref=d1-org-video-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_video_es) | Transcripciones nativas en 9 plataformas (YouTube, TikTok, Douyin, Bilibili, X, Reddit, Facebook, LinkedIn, Youku): $0.56/1K subtítulos nativos; $2.50/1K min ASR |
 | [Búsqueda](https://everyinfra.com/en/market/search-seo?ref=d1-org-search-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_search_es) | 17 herramientas de búsqueda web, lectura Markdown y rastreo con enlaces a la fuente |
 | [IA](https://everyinfra.com/en/market/ai?ref=d1-org-ai-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_ai_es) | Chat compatible con <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI, gratis después de una recarga |
 | [Extensiones Chrome y Firefox](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk) ([Firefox](https://addons.mozilla.org/addon/everyinfra-json-mcp/)) | Extensión oficial **EveryInfra: Page Data to JSON & MCP** para extraer JSON y configuración MCP desde el navegador |
-| [Nodo n8n](https://github.com/everyinfra/n8n-nodes-everyinfra) | Nodo oficial `n8n-nodes-everyinfra@0.2.4` y herramienta para AI Agent con campos planos y sondeo asíncrono |
+| [Nodo n8n](https://github.com/everyinfra/n8n-nodes-everyinfra) | Nodo oficial `n8n-nodes-everyinfra@0.2.12` y herramienta para AI Agent con campos planos y sondeo asíncrono |
+
+## Seguridad, límites de presupuesto y MCP HTTPS remoto de solo lectura
+
+`POST https://api.everyinfra.com/mcp` expone `10` meta-herramientas fijas (`9/10` con `readOnlyHint: true`, `10/10` con `destructiveHint: false`) sin demonio local ni acceso a disco. La pasarela aplica `max_cost_usd` (`HTTP 422 max_cost_exceeded`, `$0.00`), `spend_limit_usd` por clave vía `POST /api/v1/customer-keys` (`HTTP 403` al alcanzar el límite) e `Idempotency-Key` de 24 h (`HTTP 409 idempotency_conflict`). [MCP Server](https://everyinfra.com/es/mcp-server?ref=d1-org-sec-0102) · [Docs](https://everyinfra.com/es/docs?ref=d1-org-sec-0102) · [Precios (USD)](https://everyinfra.com/es/pricing?ref=d1-org-sec-0102).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/listed-es-dark.jpg">
@@ -84,10 +88,16 @@ EveryInfra es un equipo de 26 personas en Santa Clara y Singapur. El mismo equip
 
 - [Extensiones oficiales (`EveryInfra: Page Data to JSON & MCP`)](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk) ([Firefox](https://addons.mozilla.org/addon/everyinfra-json-mcp/)): extracción JSON y acceso MCP en un clic desde Chrome.
 - [CLI en la nube (`@everyinfra/cli`)](https://github.com/everyinfra/everyinfra-cli): Node (`npx @everyinfra/cli`) y Python (`uvx everyinfra-cli`) con 8 AI Agent Skills y `everyinfra setup --agent` para 10 hosts.
-- [Nodo comunitario oficial n8n (`n8n-nodes-everyinfra@0.2.4`)](https://github.com/everyinfra/n8n-nodes-everyinfra): con provenance SLSA v1 y soporte AI Agent Tool.
+- [Nodo comunitario oficial n8n (`n8n-nodes-everyinfra@0.2.12`)](https://github.com/everyinfra/n8n-nodes-everyinfra): con provenance SLSA v1 y soporte AI Agent Tool.
 - [EveryInfra SDK](https://everyinfra.com/es/docs?ref=d1-org-sdk-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=sdk_docs_es): clientes Python (`pip install everyinfra`) y Node (`npm install everyinfra`).
 - Skills independientes: [Router](https://github.com/everyinfra/everyinfra-router-plugin) · [EveryData](https://github.com/everyinfra/everydata-plugin) · [EverySearch](https://github.com/everyinfra/everysearch-plugin) · [EveryAI](https://github.com/everyinfra/everyai-plugin) · [EveryMail](https://github.com/everyinfra/everymail-plugin) · [EveryProxy](https://github.com/everyinfra/everyproxy-plugin) · [Research](https://github.com/everyinfra/everyinfra-research-plugin) · [Data Export](https://github.com/everyinfra/everyinfra-data-export-plugin)
 
 </details>
+
+<!-- company-info -->
+## Empresa
+
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [Documentación](https://everyinfra.com/es/docs?ref=d1-org-sec-0102)
+<!-- /company-info -->
 
 [Documentación](https://everyinfra.com/es/docs?ref=d1-org-footer-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=footer_site_es) · [MCP Server](https://everyinfra.com/en/mcp-server?ref=d1-org-mcp-es-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=footer_mcp_es) · [<img src="assets/icons/discord.svg" width="16" height="16" alt=""> Discord](https://discord.gg/9f6KmfekZC) · [<img src="assets/icons/telegram.svg" width="16" height="16" alt=""> Telegram: Everyinfra bot](https://t.me/everyinfra_bot) · [Términos](https://everyinfra.com/terms) · [Privacidad](https://everyinfra.com/privacy)

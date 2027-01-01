@@ -42,7 +42,27 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 | [AI](https://everyinfra.com/en/market/ai?ref=d1-org-ai-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_ai) | OpenAI-compatible chat completions, free after a top-up |
 | [Cloud CLI](https://github.com/everyinfra/everyinfra-cli) | Official `@everyinfra/cli` (Node & PyPI `uvx`) + 8 AI Agent Skills & 10-host `setup --agent` — zero local Chrome or personal cookies |
 | [Chrome & Firefox Extensions](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk) ([Firefox](https://addons.mozilla.org/addon/everyinfra-json-mcp/)) | Official **EveryInfra: Page Data to JSON & MCP** Chrome extension — turn any live page into structured JSON or MCP snippets |
-| [n8n Node](https://github.com/everyinfra/n8n-nodes-everyinfra) | Official `n8n-nodes-everyinfra@0.2.4` community node & AI Agent tool with flat zero-JSON inputs and async job polling |
+| [n8n Node](https://github.com/everyinfra/n8n-nodes-everyinfra) | Official `n8n-nodes-everyinfra@0.2.12` community node & AI Agent tool with flat zero-JSON inputs and async job polling |
+
+## Security, Budget Guardrails & Read-Only Remote MCP
+
+- **Zero-install remote HTTPS MCP (`POST https://api.everyinfra.com/mcp`):** no local daemon, no third-party wrapper package, and no shell or filesystem access. Exposes `10` fixed meta-tools (`9/10` annotated `readOnlyHint: true`, `10/10` annotated `destructiveHint: false`; only `everyinfra_create_ticket` creates a support ticket).
+- **Per-request cost ceiling (`max_cost_usd`):** `POST /api/v1/social` rejects any call exceeding your ceiling pre-execution with **`HTTP 422 max_cost_exceeded`** (`$0.00` charged).
+- **Per-key spend cap & instant revocation (`spend_limit_usd`):** provision scoped tenant/agent keys via `POST /api/v1/customer-keys` (`order_id`, `customer_id`, `spend_limit_usd`) and revoke via `POST /api/v1/customer-keys/{key_id}/disable`; once reached, further calls return **`HTTP 403`**.
+- **24-hour idempotent retries (`Idempotency-Key`):** safely retry timed-out calls (`HTTP 503`, `$0.00` charged); reusing a key with different parameters returns **`HTTP 409 idempotency_conflict`**.
+
+Verify the live read-only MCP tool annotations yourself with zero auth or installs:
+
+```bash
+curl -sS https://api.everyinfra.com/mcp \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}' \
+  | python3 -c 'import sys,json; ts=json.load(sys.stdin)["result"]["tools"]; ro=sum(t["annotations"]["readOnlyHint"] for t in ts); nd=sum(not t["annotations"]["destructiveHint"] for t in ts); print(f"tools={len(ts)} readOnly={ro}/{len(ts)} nonDestructive={nd}/{len(ts)}")'
+# -> tools=10 readOnly=9/10 nonDestructive=10/10
+```
+
+[MCP Server](https://everyinfra.com/en/mcp-server?ref=d1-org-sec-0102) · [Customer Keys](https://everyinfra.com/en/customer-keys?ref=d1-org-sec-0102) · [API Docs](https://everyinfra.com/en/docs?ref=d1-org-sec-0102) · [Pricing (USD)](https://everyinfra.com/en/pricing?ref=d1-org-sec-0102)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/listed-en-dark.jpg">
@@ -88,7 +108,7 @@ EveryInfra is built by a team of 26 in Santa Clara and Singapore. The same team 
 
 - [Official Browser Extensions (`EveryInfra: Page Data to JSON & MCP`)](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk) ([Firefox Add-on](https://addons.mozilla.org/addon/everyinfra-json-mcp/)): One-click structured JSON extraction & MCP config generator right in Chrome.
 - [Official Cloud CLI (`@everyinfra/cli`)](https://github.com/everyinfra/everyinfra-cli): Node (`npx @everyinfra/cli`) & Python (`uvx everyinfra-cli`) cloud CLI with 8 AI Agent Skills and 10-host `everyinfra setup --agent`.
-- [n8n Community Node (`n8n-nodes-everyinfra@0.2.4`)](https://github.com/everyinfra/n8n-nodes-everyinfra): Official n8n node & AI Agent tool with SLSA v1 provenance.
+- [n8n Community Node (`n8n-nodes-everyinfra@0.2.12`)](https://github.com/everyinfra/n8n-nodes-everyinfra): Official n8n node & AI Agent tool with SLSA v1 provenance.
 - [AI Framework SDKs (PyPI)](https://everyinfra.com/en/docs?ref=d1-org-sdk-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=sdk_docs): **15 official PyPI packages** — `langchain-everyinfra`, `crewai-everyinfra`, `llama-index-tools-everyinfra`, `everyinfra-haystack`, `openai-agents-everyinfra`, `pydantic-ai-everyinfra`, `autogen-everyinfra`, `semantic-kernel-everyinfra`, `google-adk-everyinfra`, `smolagents-everyinfra`, `dspy-everyinfra`, `strands-everyinfra`, `agno-everyinfra`, `everyinfra-cli`, and core `everyinfra` (plus `npm install everyinfra`).
 - Standalone skills: [Router](https://github.com/everyinfra/everyinfra-router-plugin) · [EveryData](https://github.com/everyinfra/everydata-plugin) · [EverySearch](https://github.com/everyinfra/everysearch-plugin) · [EveryAI](https://github.com/everyinfra/everyai-plugin) · [EveryMail](https://github.com/everyinfra/everymail-plugin) · [EveryProxy](https://github.com/everyinfra/everyproxy-plugin) · [Research](https://github.com/everyinfra/everyinfra-research-plugin) · [Data Export](https://github.com/everyinfra/everyinfra-data-export-plugin)
 

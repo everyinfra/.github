@@ -39,7 +39,16 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 | [AI](https://everyinfra.com/en/market/ai?ref=d1-org-ai-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=table_ai_zh) | <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI 兼容的对话接口，充值后免费用 |
 | [云端 CLI](https://github.com/everyinfra/everyinfra-cli/blob/main/README.zh-CN.md) | 官方 `@everyinfra/cli`（Node & PyPI `uvx`）+ 8 项 Agent Skills 与 10 宿主一键 `setup --agent`，零本地 Chrome 与个人 Cookie |
 | [Chrome / Firefox 扩展](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk)（[Firefox](https://addons.mozilla.org/addon/everyinfra-json-mcp/)） | 官方 **EveryInfra: Page Data to JSON & MCP** 浏览器扩展，一键把当前网页转结构化 JSON 与 MCP 配置 |
-| [n8n 节点](https://github.com/everyinfra/n8n-nodes-everyinfra) | 官方 `n8n-nodes-everyinfra@0.2.4` 社区节点与 AI Agent 工具（扁平零 JSON 表单 + 异步轮询） |
+| [n8n 节点](https://github.com/everyinfra/n8n-nodes-everyinfra) | 官方 `n8n-nodes-everyinfra@0.2.12` 社区节点与 AI Agent 工具（扁平零 JSON 表单 + 异步轮询） |
+
+## 安全架构、预算硬护栏与只读远程 HTTPS MCP
+
+- **免安装只读远程 HTTPS MCP（`POST https://api.everyinfra.com/mcp`，中国大陆直连 `https://api-cn.everyinfra.com/mcp`）：** 零本地守护进程、零第三方包装器、不碰本地文件系统与 Shell；固定 `10` 个元工具中 **`9/10` 标注 `readOnlyHint: true`**、**`10/10` 标注 `destructiveHint: false`**（仅 `everyinfra_create_ticket` 用于提交工单）。
+- **单次限价（`max_cost_usd`）：** `POST /api/v1/social` 超出上限在执行前返回 **`HTTP 422 max_cost_exceeded`**，计费 `$0.00`。
+- **单 Key 硬封顶与即时停用（`spend_limit_usd`）：** 通过 `POST /api/v1/customer-keys` 签发独立限额 Key，并可调用 `POST /api/v1/customer-keys/{key_id}/disable` 立即停用；触顶返回 **`HTTP 403`**。
+- **24 小时幂等去重（`Idempotency-Key`）：** 同步调用失败不收费（`HTTP 503` 可安全重试），同键换参返回 **`HTTP 409 idempotency_conflict`**。
+
+[MCP 服务](https://everyinfra.com/mcp-server?ref=d1-org-sec-0102) · [文档](https://everyinfra.com/docs?ref=d1-org-sec-0102) · [定价（USD）](https://everyinfra.com/pricing?ref=d1-org-sec-0102)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/listed-zh-dark.jpg">
@@ -69,7 +78,7 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 
 ## 工程师团队
 
-万有引擎（EveryInfra）的团队有 26 人，在 Santa Clara 和新加坡两地。网关、计费、数据管线、控制台、文档和 SDK，都由这个团队开发、测试、上线。
+EveryInfra 的团队有 26 人，在 Santa Clara 和新加坡两地。网关、计费、数据管线、控制台、文档和 SDK，都由这个团队开发、测试、上线。
 
 | 测什么 | 怎么测 |
 |---|---|
@@ -78,17 +87,23 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 | 返回的数据 | 抽样核对字段，看平台有没有改版。 |
 | 上线以后 | 接口页上写着近 24 小时的成功率。 |
 
-[关于万有引擎](https://everyinfra.com/about) · 采购、大用量：sales@everyinfra.com · 安全漏洞：security@everyinfra.com
+[关于 EveryInfra](https://everyinfra.com/about) · 采购、大用量：sales@everyinfra.com · 安全漏洞：security@everyinfra.com
 
 <details>
 <summary><b>SDK 发布与开源工具</b></summary>
 
 - [官方浏览器扩展（`EveryInfra: Page Data to JSON & MCP`）](https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk)（[Firefox 扩展](https://addons.mozilla.org/addon/everyinfra-json-mcp/)）：浏览器内一键提取页面结构化 JSON 并导出 MCP 配置。
 - [官方云端 CLI（`@everyinfra/cli`）](https://github.com/everyinfra/everyinfra-cli/blob/main/README.zh-CN.md)：支持 `npx @everyinfra/cli` 与 `uvx everyinfra-cli`，内置 8 项垂直 Agent Skills 与 10 宿主一键 `everyinfra setup --agent`。
-- [n8n 官方社区节点（`n8n-nodes-everyinfra@0.2.4`）](https://github.com/everyinfra/n8n-nodes-everyinfra)：带 SLSA v1 provenance 认证，支持 AI Agent Tool 与异步自动轮询。
+- [n8n 官方社区节点（`n8n-nodes-everyinfra@0.2.12`）](https://github.com/everyinfra/n8n-nodes-everyinfra)：带 SLSA v1 provenance 认证，支持 AI Agent Tool 与异步自动轮询。
 - [AI 框架与核心 SDK](https://everyinfra.com/docs?ref=d1-org-sdk-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=sdk_docs_zh)：**15 个 PyPI 官方包全满编** — `langchain-everyinfra`、`crewai-everyinfra`、`llama-index-tools-everyinfra`、`everyinfra-haystack`、`openai-agents-everyinfra`、`pydantic-ai-everyinfra`、`autogen-everyinfra`、`semantic-kernel-everyinfra`、`google-adk-everyinfra`、`smolagents-everyinfra`、`dspy-everyinfra`、`strands-everyinfra`、`agno-everyinfra`、`everyinfra-cli` 与核心 `everyinfra`（另含 `npm install everyinfra`）。
 - 独立 Skill：[Router](https://github.com/everyinfra/everyinfra-router-plugin) · [EveryData](https://github.com/everyinfra/everydata-plugin) · [EverySearch](https://github.com/everyinfra/everysearch-plugin) · [EveryAI](https://github.com/everyinfra/everyai-plugin) · [EveryMail](https://github.com/everyinfra/everymail-plugin) · [EveryProxy](https://github.com/everyinfra/everyproxy-plugin) · [Research](https://github.com/everyinfra/everyinfra-research-plugin) · [Data Export](https://github.com/everyinfra/everyinfra-data-export-plugin)
 
 </details>
+
+<!-- company-info -->
+## 公司信息
+
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [EveryInfra 文档](https://everyinfra.com/docs?ref=d1-org-sec-0102)
+<!-- /company-info -->
 
 [文档](https://everyinfra.com/docs?ref=d1-org-footer-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=footer_site_zh) · [MCP 服务](https://everyinfra.com/en/mcp-server?ref=d1-org-mcp-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=footer_mcp_zh) · [定价](https://everyinfra.com/pricing?ref=d1-org-price-zh-b1&utm_source=github&utm_medium=readme&utm_campaign=org-profile&utm_content=footer_pricing_zh) · [<img src="assets/icons/discord.svg" width="16" height="16" alt=""> Discord](https://discord.gg/9f6KmfekZC) · [<img src="assets/icons/telegram.svg" width="16" height="16" alt=""> Telegram：Everyinfra bot](https://t.me/everyinfra_bot) · [条款](https://everyinfra.com/terms) · [隐私](https://everyinfra.com/privacy)
