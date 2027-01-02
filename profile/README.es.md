@@ -72,7 +72,7 @@ Los dos gráficos se regeneran cada día: el primero con los catálogos en vivo 
 
 ## Equipo de ingeniería
 
-EveryInfra es un equipo de 26 personas en Santa Clara y Singapur. El mismo equipo desarrolla, prueba y publica la pasarela, la facturación, los pipelines de datos, la consola, la documentación y los SDK.
+Este equipo desarrolla, prueba y publica la pasarela, la facturación, los datos de 184 plataformas, la consola, la documentación y los SDK.
 
 | Qué probamos | Cómo |
 |---|---|

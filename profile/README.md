@@ -92,7 +92,7 @@ Both charts are regenerated every day: the first from the live catalogs, the sec
 
 ## Engineering team
 
-EveryInfra is built by a team of 26 in Santa Clara and Singapore. The same team builds, tests and ships the gateway, billing, the data pipelines, the console, the docs and the SDKs.
+This team builds, tests and ships the gateway, billing, data pipelines for 184 platforms, the console, the docs and the SDKs.
 
 | What we check | How |
 |---|---|

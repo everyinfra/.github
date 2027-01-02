@@ -78,7 +78,7 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 
 ## 工程师团队
 
-EveryInfra 的团队有 26 人，在 Santa Clara 和新加坡两地。网关、计费、数据管线、控制台、文档和 SDK，都由这个团队开发、测试、上线。
+网关、计费、184 个平台的数据管线、控制台、文档和 SDK，都由这个团队开发、测试、上线。
 
 | 测什么 | 怎么测 |
 |---|---|
