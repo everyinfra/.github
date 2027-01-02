@@ -114,6 +114,17 @@ This team builds, tests and ships the gateway, billing, data pipelines for 184 p
 
 </details>
 
+## Free Open Datasets (Hugging Face)
+
+Explore 70+ free public-web datasets (Parquet & CSV) on our official [EveryInfra Hugging Face Hub](https://huggingface.co/everyinfra?ref=d1-gh-datasets):
+
+- [`retail-grocery-price-dataset`](https://huggingface.co/datasets/everyinfra/retail-grocery-price-dataset) (157.4M rows) — retail grocery pricing & inflation tracking
+- [`amazon-1-4m-products-pricing-dataset`](https://huggingface.co/datasets/everyinfra/amazon-1-4m-products-pricing-dataset) (1.42M rows) — e-commerce product taxonomy & pricing intelligence
+- [`xiaohongshu-notes-comments-sample-2026`](https://huggingface.co/datasets/everyinfra/xiaohongshu-notes-comments-sample-2026) (5,819 rows) — consumer sentiment & social-commerce NLP
+- [`linkedin-ai-data-jobs-skills-2026`](https://huggingface.co/datasets/everyinfra/linkedin-ai-data-jobs-skills-2026) (36.6K rows) — AI hiring demand & extracted skill signals
+
+Need fresh live data beyond static snapshots? Query 180+ platforms / 1,900+ APIs + 17 AI search tools via [EveryInfra Data APIs](https://everyinfra.com/en/market?ref=d1-gh-datasets) (pay-as-you-go USD from `$0.56/1K`; failed synchronous calls are not charged).
+
 <!-- company-info -->
 ## Company
 

@@ -94,6 +94,17 @@ Este equipo desarrolla, prueba y publica la pasarela, la facturación, los datos
 
 </details>
 
+## Datasets Abiertos Gratuitos (Hugging Face)
+
+Descarga más de 70 datasets públicos gratuitos (Parquet y CSV) en nuestro [Hub oficial de EveryInfra en Hugging Face](https://huggingface.co/everyinfra?ref=d1-gh-datasets):
+
+- [`retail-grocery-price-dataset`](https://huggingface.co/datasets/everyinfra/retail-grocery-price-dataset) (157,4 M filas) — precios minoristas y seguimiento de inflación
+- [`amazon-1-4m-products-pricing-dataset`](https://huggingface.co/datasets/everyinfra/amazon-1-4m-products-pricing-dataset) (1,42 M filas) — taxonomía de productos y precios en comercio electrónico
+- [`xiaohongshu-notes-comments-sample-2026`](https://huggingface.co/datasets/everyinfra/xiaohongshu-notes-comments-sample-2026) (5.819 filas) — sentimiento del consumidor y NLP social
+- [`linkedin-ai-data-jobs-skills-2026`](https://huggingface.co/datasets/everyinfra/linkedin-ai-data-jobs-skills-2026) (36,6 K filas) — empleos de IA y señales de habilidades
+
+¿Necesitas datos en vivo más allá de las muestras estáticas? Consulta más de 180 plataformas / 1.900+ APIs + 17 herramientas de búsqueda con IA en [EveryInfra Data APIs](https://everyinfra.com/es/market?ref=d1-gh-datasets) (pago por uso en USD desde `$0.56/1K`; las llamadas síncronas fallidas no se cobran).
+
 <!-- company-info -->
 ## Empresa
 

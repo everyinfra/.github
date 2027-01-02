@@ -100,6 +100,17 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
 
 </details>
 
+## 免费开源数据集（Hugging Face）
+
+在官方 [EveryInfra Hugging Face 主页](https://huggingface.co/everyinfra?ref=d1-gh-datasets) 免费下载 70+ 份公开网页数据集（Parquet / CSV）：
+
+- [`retail-grocery-price-dataset`](https://huggingface.co/datasets/everyinfra/retail-grocery-price-dataset)（1.574 亿行）— 商超零售价格与通胀追踪
+- [`amazon-1-4m-products-pricing-dataset`](https://huggingface.co/datasets/everyinfra/amazon-1-4m-products-pricing-dataset)（142 万行）— 亚马逊商品类目与定价情报
+- [`xiaohongshu-notes-comments-sample-2026`](https://huggingface.co/datasets/everyinfra/xiaohongshu-notes-comments-sample-2026)（5,819 行）— 小红书消费舆情与社媒电商 NLP
+- [`linkedin-ai-data-jobs-skills-2026`](https://huggingface.co/datasets/everyinfra/linkedin-ai-data-jobs-skills-2026)（3.66 万行）— AI 岗位与技能结构化信号
+
+需要超越静态样本的实时线上数据？直接调用 [EveryInfra 数据接口市场](https://everyinfra.com/market?ref=d1-gh-datasets)（180+ 平台 / 1,900+ 接口 + 17 个 AI 搜索工具，纯美元按量计费 `$0.56/1K` 起，同步调用失败不收费）。
+
 <!-- company-info -->
 ## 公司信息
 
